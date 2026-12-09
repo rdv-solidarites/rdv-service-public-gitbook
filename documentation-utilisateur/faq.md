@@ -200,25 +200,15 @@ Conservez le mot de passe généré.
 Si vous avez perdu le mot de passe généré, supprimez le dans Mots de passe existants et recréez en un nouveau.
 {% endhint %}
 
-#### Étape 2 : récupération du lien du calendrier à synchroniser
+#### Étape 2 : configuration de la synchronisation dans RDV Service Public
 
-Allez dans les propriétés de votre calendrier
+Sur RDV Service Public, cliquez sur votre nom en haut à droite, puis sélectionnez «_Synchronisation d’agenda_ ».&#x20;
 
-<figure><img src="../.gitbook/assets/29c6f23b-468e-4ac7-b73c-d157649a02c0.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7).png" alt="" width="188"><figcaption></figcaption></figure>
 
-Puis copiez l’URL CalDAV
+Puis cliquez sur « _Connecter mon agenda via CalDAV_ ».
 
-<figure><img src="../.gitbook/assets/8f91b34d-2c06-40e1-b51a-42f2c5909445.png" alt=""><figcaption></figcaption></figure>
-
-#### Étape 3 : configuration de la synchronisation dans RDV Service Public
-
-Sur RDV Service Public, cliquez sur votre nom en haut à droite, puis sélectionnez « _Synchronisation d’agenda_ ».
-
-<figure><img src="../.gitbook/assets/762bb42a-264f-4a17-a3c6-58633b9b2fba.png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/52ac213d-0356-458b-8507-a0c64301667c (1).png" alt=""><figcaption></figcaption></figure>
-
-Cliquez sur « _Connecter mon agenda via CalDAV_ ».
+<figure><img src="../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 💡Si vous ne voyez pas le menu ci-après, rendez-vous directement sur cette page : [https://rdv.anct.gouv.fr/agents/calendar\_sync/caldav\_sync](https://rdv.anct.gouv.fr/agents/calendar_sync/caldav_sync)
@@ -228,7 +218,9 @@ Dans le formulaire qui s’affiche, renseignez les informations suivantes :
 
 * **Nom d’utilisateur** : votre adresse email utilisée pour la connexion à votre compte de La Suite.
 * **Mot de passe** : le mot de passe généré dans l'étape 1.
-* **URL de l’agenda CalDAV** : l’URL copiée à l’étape 2.
+* **URL de l’agenda CalDAV** : [https://messagerie.numerique.gouv.fr/dav/caldav](https://messagerie.numerique.gouv.fr/dav/caldav)
+
+Vous pourrez ensuite choisir le calendrier à synchroniser si vous en avez plusieurs.
 
 Si vous avez saisi les bonnes informations, tous vos rendez-vous à partir de la date du jour seront automatiquement envoyé dans le calendrier choisi.
 
