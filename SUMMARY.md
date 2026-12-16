@@ -27,6 +27,7 @@ collapsed: true
 * [Fiches usagers](fonctionnalites/fiches-usagers.md)
 * [Agents](fonctionnalites/agents.md)
 * [Les motifs](fonctionnalites/motifs.md)
+* [Les services](fonctionnalites/services.md)
 
 ## Intégration
 
