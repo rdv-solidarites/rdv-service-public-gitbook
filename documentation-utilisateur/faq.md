@@ -196,7 +196,7 @@ Vous trouverez la procédure pour trouver une disponibilité dans d’autres org
 
 <summary><strong>Puis-je modifier ou supprimer les données des usagers ?</strong></summary>
 
-Vous pouvez supprimer ou modifier les données des usagers. Sur la fiche des usagers, des options Modifier et Supprimer sont prévues à cet effet. Si aucunes modifications n’est apportée et que l’usager n’a pris aucun RDV durant deux ans, alors ses données seront supprimées automatiquement.
+Oui, via les options Modifier et Supprimer de la fiche usager. Plus de détails ici : [#modification-ou-suppression-des-donnees-des-usagers](../fonctionnalites/fiches-usagers.md#modification-ou-suppression-des-donnees-des-usagers "mention")
 
 </details>
 
@@ -204,20 +204,7 @@ Vous pouvez supprimer ou modifier les données des usagers. Sur la fiche des usa
 
 <summary><strong>Comment créer une fiche usager ?</strong></summary>
 
-Pour créer une fiche :
-
-* Dans le menu _**Usager**_, cliquez sur _**Créer un usager**_ ou depuis le parcours _**Trouver un RDV**_ cliquer sur _**Créer un usager**_
-* Seuls le nom et le prénom sont obligatoires.
-* La fiche sera rattachée à **l’organisation de l’agent** qui l’a créée.
-* Cliquez sur _**Créer usager**_ pour valider.
-
-**Pensez à vérifier l’orthographe des noms et prénoms pour éviter les doublons !**
-
-Une fois créée, la fiche contient :
-
-* Les **informations générales** de l’usager.
-* Son **historique** et le **statut de ses rendez-vous**.
-* Une option pour l’**inviter à créer un compte**, afin qu’il puisse **modifier ses infos** et **gérer ses rendez-vous** en autonomie depuis son esapce personnel.
+Vous trouverez la procédure pour créer une fiche usager ici : [#creation-dune-fiche-usager](../fonctionnalites/fiches-usagers.md#creation-dune-fiche-usager "mention")
 
 </details>
 
@@ -225,21 +212,7 @@ Une fois créée, la fiche contient :
 
 <summary><strong>Comment gérer un doublon de fiche usager ?</strong></summary>
 
-Les doublons peuvent apparaître lorsque :
-
-* Un professionnel crée une fiche **sans e-mail**, puis l’usager crée un compte avec une adresse e-mail.
-* Une faute de frappe lors d’une recherche fait croire qu’aucune fiche n’existe.
-
-**L’outil ne fusionne pas automatiquement les fiches, car l’unicité repose uniquement sur l’e-mail.**
-
-Pour fusionner des fiches usagers :
-
-* Accéder au menu _**Usagers**_.
-* Cliquer sur _**Fusionner deux usagers**_.
-* Entrer le nom de l’usager en double dans chaque colonne.
-* Comparez les fiches : **Différences en orange**, **similitudes en vert**.
-* Sélectionnez les informations à conserver.
-* Validez pour créer une **fiche unique fusionnée**.
+Vous trouverez la procédure pour gérer un doublon de fiche usager ici : [#fusion-de-deux-fiches-usagers-en-cas-de-doublon](../fonctionnalites/fiches-usagers.md#fusion-de-deux-fiches-usagers-en-cas-de-doublon "mention")
 
 </details>
 
