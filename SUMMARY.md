@@ -28,6 +28,7 @@ collapsed: true
 * [Agents](fonctionnalites/agents.md)
 * [Les motifs](fonctionnalites/motifs.md)
 * [Les services](fonctionnalites/services.md)
+* [Les organisations](fonctionnalites/organisations.md)
 
 ## Intégration
 
