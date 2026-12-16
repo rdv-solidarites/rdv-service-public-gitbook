@@ -25,6 +25,7 @@ collapsed: true
 * [Notifications usagers](fonctionnalites/notifications-usagers.md)
 * [Les agendas](fonctionnalites/agendas.md)
 * [Fiches usagers](fonctionnalites/fiches-usagers.md)
+* [Agents](fonctionnalites/agents.md)
 
 ## Intégration
 
