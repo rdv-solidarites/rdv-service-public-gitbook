@@ -264,7 +264,7 @@ Vous trouverez la procédure pour supprimer un agent ici : [#suppression-dun-age
 
 <summary><strong>À</strong> <strong>quoi servent les motifs ?</strong></summary>
 
-Le motif est la raison du rendez-vous. Il permet de catégoriser les prises de rendez-vous, d’informer l’agent sur le contenu attendu et d’affiner les options (présentiel, téléphone, visio, option de prise de rendez-vous en ligne). Il permet également une configuration fine des disponibilités des agents selon leurs compétences ou capacités dans leurs plages d'ouverture.
+Vous trouverez la réponse à cette question ici : [#a-quoi-servent-les-motifs](../fonctionnalites/motifs.md#a-quoi-servent-les-motifs "mention")
 
 </details>
 
@@ -272,14 +272,7 @@ Le motif est la raison du rendez-vous. Il permet de catégoriser les prises de r
 
 <summary><strong>Puis-je dupliquer des motifs dans une nouvelle organisation ?</strong></summary>
 
-Vous pouvez dupliquer des motifs déjà créé dans une autre organisation. Cette fonctionnalité permet de répliquer une configuration dans une autre organisation en s'évitant de créer de nouveau tous les motifs.
-
-Pour dupliquer un motif :
-
-* Accéder à vos motifs depuis _**Configuration**_ puis _**Motifs de rendez-vous**_
-* Cliquer sur l'émoticône _**dupliquer**_ à droite de chaque motif
-* Sélectionner l'organisation dans laquelle dupliquer le motif
-* Au besoin, modifier des configurations du motif
+Vous trouverez la procédure pour dupliquer un motif dans une autre organisation ici : [#puis-je-dupliquer-des-motifs-dans-une-nouvelle-organisation](../fonctionnalites/motifs.md#puis-je-dupliquer-des-motifs-dans-une-nouvelle-organisation "mention")
 
 </details>
 
@@ -287,16 +280,7 @@ Pour dupliquer un motif :
 
 <summary><strong>Puis-je modifier des motifs en masse ?</strong></summary>
 
-Vous pouvez modifier des par lot. Cette fonctionnalité permet de changer des configurations pour plusieurs motifs en même temps et ainsi gagner du temps.
-
-Pour modifier des motifs en masse :
-
-* Cliquer sur votre nom en haut à droite, puis sur _**Paramètres de \[nom de votre espace]**_
-* Sélectionner _**Motifs**_
-* Filtrer et rechercher les motifs à modifier et sélectionner les par lot.
-* Cliquer sur _**modifier les motifs**_
-
-**Seul un agent admin d'espace peut modifier des motif en masse.**
+Vous trouverez la procédure pour modifier des motifs en masse ici : [#puis-je-modifier-des-motifs-en-masse](../fonctionnalites/motifs.md#puis-je-modifier-des-motifs-en-masse "mention")
 
 </details>
 

@@ -26,6 +26,7 @@ collapsed: true
 * [Les agendas](fonctionnalites/agendas.md)
 * [Fiches usagers](fonctionnalites/fiches-usagers.md)
 * [Agents](fonctionnalites/agents.md)
+* [Les motifs](fonctionnalites/motifs.md)
 
 ## Intégration
 
