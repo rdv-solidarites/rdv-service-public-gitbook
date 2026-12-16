@@ -68,7 +68,7 @@ Un Agent Admin d'Espace a accès aux _**Paramètres de l'espace**_ (en cliquant 
 
 L'Espace est votre compte dans RDV Service Public où vous intégrez vos _**organisations**_, vos _**services**_ et vos _**agents**_.
 
-<figure><img src="../.gitbook/assets/Capture d’écran 2025-07-01 à 14.49.54.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Capture d’écran 2025-07-01 à 14.49.54.png" alt=""><figcaption></figcaption></figure>
 
 ### Les organisations
 
@@ -84,7 +84,7 @@ Par exemple, la Maison des Solidarités de Vernoux et la Maison des Solidarités
 **Chaque organisation peut créer plusieurs lieux. Par défaut, chaque organisation aura un seul lieu (l'adresse de l'organisation). Toutefois, si votre organisation gère des permanences ou des antennes à l'extérieur, vous pouvez créer des lieux supplémentaires**
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/Capture d’écran 2025-07-01 à 14.50.06.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Capture d’écran 2025-07-01 à 14.50.06.png" alt=""><figcaption></figcaption></figure>
 
 ### Les services
 
@@ -100,13 +100,13 @@ Cette structure permet une organisation plus fine des agents au sein de l'entit�
 **Vous avez la possibilité d'activer ou de désactiver des services dans votre espace.**
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/Capture d’écran 2025-07-01 à 14.50.31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Capture d’écran 2025-07-01 à 14.50.31.png" alt=""><figcaption></figcaption></figure>
 
 ### Les agents
 
 Les agents sont les utilisateurs de RDV Service Public. Chaque agent obtient un compte utilisateur après avoir été invité par un <mark style="color:green;">Agent Admin</mark> ou un <mark style="color:red;">Agent Admin d'Espace</mark>.
 
-<figure><img src="../.gitbook/assets/Capture d’écran 2025-07-01 à 14.50.41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Capture d’écran 2025-07-01 à 14.50.41.png" alt=""><figcaption></figcaption></figure>
 
 ### Exemple 💡
 
@@ -116,4 +116,4 @@ La commune de Saint-Péron possède un compte (son espace) et utilise la solutio
 
 Chaque agent est rattaché à son service au sein de son organisation, ce qui permet de cloisonner l'accès aux informations des usagers et des rendez-vous.
 
-<figure><img src="../.gitbook/assets/Capture d’écran 2024-09-25 à 12.47.38.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Capture d’écran 2024-09-25 à 12.47.38.png" alt=""><figcaption></figcaption></figure>
