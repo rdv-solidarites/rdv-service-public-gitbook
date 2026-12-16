@@ -290,7 +290,7 @@ Oui, mais seul un agent admin d’espace peut modifier des motifs en masse. Plus
 
 <summary><strong>À quoi servent les services ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#role-des-services](../fonctionnalites/services.md#role-des-services "mention")
+Les services servent à organiser votre espace en sous-ensembles cloisonnés, chacun avec ses agents et ses motifs. Plus de détails ici : [#role-des-services](../fonctionnalites/services.md#role-des-services "mention")
 
 </details>
 
