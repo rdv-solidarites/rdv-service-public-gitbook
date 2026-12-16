@@ -24,6 +24,7 @@ collapsed: true
 * [Prise de rendez-vous en ligne](fonctionnalites/prise-de-rdv-en-ligne.md)
 * [Notifications usagers](fonctionnalites/notifications-usagers.md)
 * [Les agendas](fonctionnalites/agendas.md)
+* [Fiches usagers](fonctionnalites/fiches-usagers.md)
 
 ## Intégration
 
