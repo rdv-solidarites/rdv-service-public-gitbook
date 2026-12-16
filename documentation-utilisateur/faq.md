@@ -308,7 +308,7 @@ Vous trouverez la procédure pour utiliser les services ici : [#activation-et-ut
 
 <summary><strong>À quoi servent les organisations ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#a-quoi-servent-les-organisations](../fonctionnalites/organisations.md#a-quoi-servent-les-organisations "mention")
+Vous trouverez la réponse à cette question ici : [#role-des-organisations](../fonctionnalites/organisations.md#role-des-organisations "mention")
 
 </details>
 
@@ -316,7 +316,7 @@ Vous trouverez la réponse à cette question ici : [#a-quoi-servent-les-organisa
 
 <summary><strong>À quoi servent les options de configuration d'une organisation ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#a-quoi-servent-les-options-de-configuration-dune-organisation](../fonctionnalites/organisations.md#a-quoi-servent-les-options-de-configuration-dune-organisation "mention")
+Vous trouverez la réponse à cette question ici : [#options-de-configuration-dune-organisation](../fonctionnalites/organisations.md#options-de-configuration-dune-organisation "mention")
 
 </details>
 
@@ -324,7 +324,7 @@ Vous trouverez la réponse à cette question ici : [#a-quoi-servent-les-options-
 
 <summary><strong>Comment créer des organisations ?</strong></summary>
 
-Vous trouverez la procédure pour créer une organisation ici : [#comment-creer-des-organisations](../fonctionnalites/organisations.md#comment-creer-des-organisations "mention")
+Vous trouverez la procédure pour créer une organisation ici : [#creation-dune-organisation](../fonctionnalites/organisations.md#creation-dune-organisation "mention")
 
 </details>
 
