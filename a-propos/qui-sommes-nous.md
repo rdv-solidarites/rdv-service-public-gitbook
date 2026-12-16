@@ -55,11 +55,11 @@ _Donner la possibilité à tout agent qui le souhaite, à un groupe d’agents, 
 
 ## L’historique
 
-Le point de départ est une investigation menée en 2018 par le département du Pas-De-Calais qui a mis en évidence les difficultés de prise de rendez-vous dans les services médico-sociaux du département.
+Le point de départ est une investigation menée en 2018 par le département du Pas-De-Calais qui a mis en évidence les difficultés de prise de rendez-vous dans les services médico-sociaux du département.
 
 #### ➜ De 2019 à 2022
 
-Avec l’accompagnement de la DINUM puis de l’ANCT, 13 départements ont formé un consortium pour développer une solution numérique commune appelée RDV Solidarités.
+Avec l’accompagnement de la DINUM puis de l’ANCT, 13 départements ont formé un consortium pour développer une solution numérique commune appelée RDV Solidarités.
 
 #### ➜ En 2023
 
