@@ -62,7 +62,7 @@ Vous trouverez des pistes ici [#pourquoi-certains-rdv-ne-sont-pas-synchronises-d
 
 <summary><strong>Comment mettre en place de la prise de rendez-vous en ligne ?</strong></summary>
 
-Retrouvez la procédure complète pour activer la prise de rendez-vous en ligne ici : [#comment-mettre-en-place-de-la-prise-de-rendez-vous-en-ligne](../fonctionnalites/prise-de-rdv-en-ligne.md#comment-mettre-en-place-de-la-prise-de-rendez-vous-en-ligne "mention")
+Retrouvez la procédure complète pour activer la prise de rendez-vous en ligne ici : [#mise-en-place-de-la-prise-de-rendez-vous-en-ligne](../fonctionnalites/prise-de-rdv-en-ligne.md#mise-en-place-de-la-prise-de-rendez-vous-en-ligne "mention")
 
 </details>
 
@@ -70,7 +70,7 @@ Retrouvez la procédure complète pour activer la prise de rendez-vous en ligne 
 
 <summary><strong>Est-il possible d'ajouter un formulaire dans le parcours en ligne ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#est-il-possible-dajouter-un-formulaire-dans-le-parcours-en-ligne](../fonctionnalites/prise-de-rdv-en-ligne.md#est-il-possible-dajouter-un-formulaire-dans-le-parcours-en-ligne "mention")
+Vous trouverez la réponse à cette question ici : [#ajout-dun-formulaire-dans-le-parcours-en-ligne](../fonctionnalites/prise-de-rdv-en-ligne.md#ajout-dun-formulaire-dans-le-parcours-en-ligne "mention")
 
 </details>
 
@@ -78,7 +78,7 @@ Vous trouverez la réponse à cette question ici : [#est-il-possible-dajouter-un
 
 <summary><strong>Puis-je utiliser une solution d'intégration type iFrame sur mon site internet ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#puis-je-utiliser-une-solution-dintegration-type-iframe-sur-mon-site-internet](../fonctionnalites/prise-de-rdv-en-ligne.md#puis-je-utiliser-une-solution-dintegration-type-iframe-sur-mon-site-internet "mention")
+Vous trouverez la réponse à cette question ici : [#integration-de-type-iframe-sur-un-site-internet](../fonctionnalites/prise-de-rdv-en-ligne.md#integration-de-type-iframe-sur-un-site-internet "mention")
 
 </details>
 
@@ -86,7 +86,7 @@ Vous trouverez la réponse à cette question ici : [#puis-je-utiliser-une-soluti
 
 <summary><strong>Comment les usagers prennent-ils rendez-vous ?</strong></summary>
 
-Vous trouverez le détail du parcours usager en ligne ici : [#comment-les-usagers-prennent-ils-rendez-vous](../fonctionnalites/prise-de-rdv-en-ligne.md#comment-les-usagers-prennent-ils-rendez-vous "mention")
+Vous trouverez le détail du parcours usager en ligne ici : [#prise-de-rendez-vous-des-usagers-en-ligne](../fonctionnalites/prise-de-rdv-en-ligne.md#prise-de-rendez-vous-des-usagers-en-ligne "mention")
 
 </details>
 
@@ -94,7 +94,7 @@ Vous trouverez le détail du parcours usager en ligne ici : [#comment-les-usager
 
 <summary><strong>Comment rendre accessible mes disponiblités à des partenaires ?</strong></summary>
 
-Vous trouverez la procédure pour ouvrir vos disponibilités à des partenaires ici : [#comment-rendre-accessible-mes-disponiblites-a-des-partenaires](../fonctionnalites/prise-de-rdv-en-ligne.md#comment-rendre-accessible-mes-disponiblites-a-des-partenaires "mention")
+Vous trouverez la procédure pour ouvrir vos disponibilités à des partenaires ici : [#rendre-ses-disponibilites-accessibles-a-des-partenaires](../fonctionnalites/prise-de-rdv-en-ligne.md#rendre-ses-disponibilites-accessibles-a-des-partenaires "mention")
 
 </details>
 
