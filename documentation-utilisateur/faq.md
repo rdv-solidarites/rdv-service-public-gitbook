@@ -104,7 +104,7 @@ Vous trouverez la procédure pour ouvrir vos disponibilités à des partenaires 
 
 <summary><strong>Puis-je modifier les informations du SMS ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#puis-je-modifier-les-informations-du-sms](../fonctionnalites/notifications-usagers.md#puis-je-modifier-les-informations-du-sms "mention")
+Vous trouverez la réponse à cette question ici : [#modification-des-informations-du-sms](../fonctionnalites/notifications-usagers.md#modification-des-informations-du-sms "mention")
 
 </details>
 
@@ -112,7 +112,7 @@ Vous trouverez la réponse à cette question ici : [#puis-je-modifier-les-inform
 
 <summary><strong>Quand sont envoyées les notifications SMS et email des usagers ?</strong></summary>
 
-Vous trouverez le détail des envois de notifications usagers ici : [#quand-sont-envoyees-les-notifications-sms-et-email-des-usagers](../fonctionnalites/notifications-usagers.md#quand-sont-envoyees-les-notifications-sms-et-email-des-usagers "mention")
+Vous trouverez le détail des envois de notifications usagers ici : [#envoi-des-notifications-sms-et-email-aux-usagers](../fonctionnalites/notifications-usagers.md#envoi-des-notifications-sms-et-email-aux-usagers "mention")
 
 </details>
 
@@ -120,7 +120,7 @@ Vous trouverez le détail des envois de notifications usagers ici : [#quand-sont
 
 <summary><strong>Puis-je ajouter des instructions dans les notifications des usagers ?</strong></summary>
 
-Vous trouverez la procédure pour ajouter des instructions ici : [#puis-je-ajouter-des-instructions-dans-les-notifications-des-usagers](../fonctionnalites/notifications-usagers.md#puis-je-ajouter-des-instructions-dans-les-notifications-des-usagers "mention")
+Vous trouverez la procédure pour ajouter des instructions ici : [#ajout-dinstructions-dans-les-notifications-aux-usagers](../fonctionnalites/notifications-usagers.md#ajout-dinstructions-dans-les-notifications-aux-usagers "mention")
 
 </details>
 
@@ -128,7 +128,7 @@ Vous trouverez la procédure pour ajouter des instructions ici : [#puis-je-ajout
 
 <summary><strong>Qu’est-ce que peut faire un usager depuis ces notification SMS ?</strong></summary>
 
-Vous trouverez les actions possibles depuis le SMS ici : [#quest-ce-que-peut-faire-un-usager-depuis-ces-notification-sms](../fonctionnalites/notifications-usagers.md#quest-ce-que-peut-faire-un-usager-depuis-ces-notification-sms "mention")
+Vous trouverez les actions possibles depuis le SMS ici : [#actions-possibles-depuis-le-sms-de-lusager](../fonctionnalites/notifications-usagers.md#actions-possibles-depuis-le-sms-de-lusager "mention")
 
 </details>
 

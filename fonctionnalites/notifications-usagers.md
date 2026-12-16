@@ -4,11 +4,11 @@ icon: comment-sms
 
 # Notifications usagers
 
-## Puis-je modifier les informations du SMS ?
+## Modification des informations du SMS
 
-Il n’est pas possible de modifier le modèle SMS : le nombre de caractères pour les SMS est limité. Aussi certaines informations comme le nom du motif peut porter atteinte à l’usager. Nous avons donc fait le choix de limiter les informations présentes dans le SMS.
+Le modèle SMS n’est pas modifiable : le nombre de caractères pour les SMS est limité. Aussi certaines informations comme le nom du motif peut porter atteinte à l’usager. Nous avons donc fait le choix de limiter les informations présentes dans le SMS.
 
-## Quand sont envoyées les notifications SMS et email des usagers ?
+## Envoi des notifications SMS et email aux usagers
 
 Cette fonctionnalité permet d'automatiser les informations de rendez-vous à vos usagers. Elle répond à plusieurs besoins agents et usagers. Elle permet de diminuer l'absentéisme et d'éviter les manipulation de rappel chronophage pour les agents. Elle permet aussi à l'usager de garder une trace des informations du rendez-vous dans son téléphone.
 
@@ -19,9 +19,9 @@ Plusieurs actions déclenchent l'envoi de SMS :
 * Une notification de **rendez-vous modifié** : l'usager reçoit immédiatement une notification en cas de modification du rendez-vous.
 * Une notification de **rendez-vous annulé** : l'usager reçoit immédiatement une notification en cas d'annulation du rendez-vous. Si l'usager est à l'origine de l'annulation, il doit le faire au moins 4 heures avant l'heure prévue du rendez-vous.
 
-## Puis-je ajouter des instructions dans les notifications des usagers ?
+## Ajout d'instructions dans les notifications aux usagers
 
-Vous pouvez ajouter des instructions dans les notifications emails que recevront les usagers. Ces instructions peuvent être personnalisées motif par motif.
+Il est possible d’ajouter des instructions dans les notifications emails que recevront les usagers. Ces instructions peuvent être personnalisées motif par motif.
 
 Pour ajouter des instructions dans les notification email :
 
@@ -35,7 +35,7 @@ Ces informations apparaîtront à 3 niveaux :
 * Dans la notification email de création et de rappel usager
 * Dans la note d'information accessible depuis l'URL du SMS
 
-## Qu’est-ce que peut faire un usager depuis ces notification SMS ?
+## Actions possibles depuis le SMS de l'usager
 
 Chaque usager recevra une notification par SMS et/ou email.
 
