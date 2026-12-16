@@ -104,7 +104,7 @@ Vous trouverez la procédure pour ouvrir vos disponibilités à des partenaires 
 
 <summary><strong>Puis-je modifier les informations du SMS ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#modification-des-informations-du-sms](../fonctionnalites/notifications-usagers.md#modification-des-informations-du-sms "mention")
+Non, le modèle SMS n’est pas modifiable. Plus de détails ici : [#modification-des-informations-du-sms](../fonctionnalites/notifications-usagers.md#modification-des-informations-du-sms "mention")
 
 </details>
 
