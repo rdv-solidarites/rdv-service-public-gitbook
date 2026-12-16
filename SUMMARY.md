@@ -29,6 +29,7 @@ collapsed: true
 * [Les motifs](fonctionnalites/motifs.md)
 * [Les services](fonctionnalites/services.md)
 * [Les organisations](fonctionnalites/organisations.md)
+* [La prescription](fonctionnalites/prescription.md)
 
 ## Intégration
 
