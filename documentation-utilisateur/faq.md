@@ -196,7 +196,7 @@ Vous trouverez la procédure pour trouver une disponibilité dans d’autres org
 
 <summary><strong>Puis-je modifier ou supprimer les données des usagers ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#puis-je-modifier-ou-supprimer-les-donnees-des-usagers](../fonctionnalites/fiches-usagers.md#puis-je-modifier-ou-supprimer-les-donnees-des-usagers "mention")
+Vous trouverez la réponse à cette question ici : [#modification-ou-suppression-des-donnees-des-usagers](../fonctionnalites/fiches-usagers.md#modification-ou-suppression-des-donnees-des-usagers "mention")
 
 </details>
 
@@ -204,7 +204,7 @@ Vous trouverez la réponse à cette question ici : [#puis-je-modifier-ou-supprim
 
 <summary><strong>Comment créer une fiche usager ?</strong></summary>
 
-Vous trouverez la procédure pour créer une fiche usager ici : [#comment-creer-une-fiche-usager](../fonctionnalites/fiches-usagers.md#comment-creer-une-fiche-usager "mention")
+Vous trouverez la procédure pour créer une fiche usager ici : [#creation-dune-fiche-usager](../fonctionnalites/fiches-usagers.md#creation-dune-fiche-usager "mention")
 
 </details>
 
@@ -212,7 +212,7 @@ Vous trouverez la procédure pour créer une fiche usager ici : [#comment-creer-
 
 <summary><strong>Comment gérer un doublon de fiche usager ?</strong></summary>
 
-Vous trouverez la procédure pour gérer un doublon de fiche usager ici : [#comment-gerer-un-doublon-de-fiche-usager](../fonctionnalites/fiches-usagers.md#comment-gerer-un-doublon-de-fiche-usager "mention")
+Vous trouverez la procédure pour gérer un doublon de fiche usager ici : [#fusion-de-deux-fiches-usagers-en-cas-de-doublon](../fonctionnalites/fiches-usagers.md#fusion-de-deux-fiches-usagers-en-cas-de-doublon "mention")
 
 </details>
 

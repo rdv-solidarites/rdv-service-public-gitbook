@@ -4,11 +4,11 @@ icon: id-card
 
 # Fiches usagers
 
-## Puis-je modifier ou supprimer les données des usagers ?
+## Modification ou suppression des données des usagers
 
 Vous pouvez supprimer ou modifier les données des usagers. Sur la fiche des usagers, des options Modifier et Supprimer sont prévues à cet effet. Si aucunes modifications n’est apportée et que l’usager n’a pris aucun RDV durant deux ans, alors ses données seront supprimées automatiquement.
 
-## Comment créer une fiche usager ?
+## Création d’une fiche usager
 
 Pour créer une fiche :
 
@@ -25,7 +25,7 @@ Une fois créée, la fiche contient :
 * Son **historique** et le **statut de ses rendez-vous**.
 * Une option pour l’**inviter à créer un compte**, afin qu’il puisse **modifier ses infos** et **gérer ses rendez-vous** en autonomie depuis son esapce personnel.
 
-## Comment gérer un doublon de fiche usager ?
+## Fusion de deux fiches usagers en cas de doublon
 
 Les doublons peuvent apparaître lorsque :
 
