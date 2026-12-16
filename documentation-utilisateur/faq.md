@@ -222,7 +222,7 @@ Vous trouverez la procédure pour gérer un doublon de fiche usager ici : [#fusi
 
 <summary><strong>Puis-je associer un agent à plusieurs organisations ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#association-dun-agent-a-plusieurs-organisations](../fonctionnalites/agents.md#association-dun-agent-a-plusieurs-organisations "mention")
+Oui, c'est possible, plus de détails ici : [#association-dun-agent-a-plusieurs-organisations](../fonctionnalites/agents.md#association-dun-agent-a-plusieurs-organisations "mention")
 
 </details>
 
