@@ -70,7 +70,7 @@ Retrouvez la procédure complète pour activer la prise de rendez-vous en ligne 
 
 <summary><strong>Est-il possible d'ajouter un formulaire dans le parcours en ligne ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#ajout-dun-formulaire-dans-le-parcours-en-ligne](../fonctionnalites/prise-de-rdv-en-ligne.md#ajout-dun-formulaire-dans-le-parcours-en-ligne "mention")
+Non ce n'est pas possible, plus de détails ici : [#ajout-dun-formulaire-dans-le-parcours-en-ligne](../fonctionnalites/prise-de-rdv-en-ligne.md#ajout-dun-formulaire-dans-le-parcours-en-ligne "mention")
 
 </details>
 
@@ -78,7 +78,7 @@ Vous trouverez la réponse à cette question ici : [#ajout-dun-formulaire-dans-l
 
 <summary><strong>Puis-je utiliser une solution d'intégration type iFrame sur mon site internet ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#integration-de-type-iframe-sur-un-site-internet](../fonctionnalites/prise-de-rdv-en-ligne.md#integration-de-type-iframe-sur-un-site-internet "mention")
+Non, ce n'est pas possible, plus de détails ici : [#integration-de-type-iframe-sur-un-site-internet](../fonctionnalites/prise-de-rdv-en-ligne.md#integration-de-type-iframe-sur-un-site-internet "mention")
 
 </details>
 
