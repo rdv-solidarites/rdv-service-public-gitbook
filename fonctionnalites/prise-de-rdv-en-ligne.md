@@ -54,7 +54,7 @@ Une fois sur la plateforme, ils pourront :
 Deux options d’identification :
 
 1. **FranceConnect** : les informations de contact sont récupérées automatiquement. C’est le parcours le plus rapide et sécurisé.
-2. **Code de connexion par e-mail** : si l’usager ne passe pas par FranceConnect, il renseigne son prénom, son nom et son adresse e-mail. Il reçoit alors un code de connexion par e-mail, qu’il saisit pour finaliser son rendez-vous.
+2. **Code de connexion par email** : si l’usager ne passe pas par FranceConnect, il renseigne son prénom, son nom et son adresse email. Il reçoit alors un code de connexion par email, qu’il saisit pour finaliser son rendez-vous.
 
 Si votre organisation ouvre la prise de rendez-vous aux professionnels, ceux-ci peuvent également s’identifier avec **ProConnect**.
 
@@ -69,7 +69,7 @@ La fonctionnalité **prescripteur** permet à un partenaire extérieur (ex. : as
 
 Des notifications seront envoyées une fois le rendez-vous planifié :
 
-* **Prescripteur** : Reçoit un e-mail de confirmation du rendez-vous.
+* **Prescripteur** : Reçoit un email de confirmation du rendez-vous.
 * **Usager** : Reçoit une confirmation et un rappel 48 heures avant le rendez-vous.
 * **Professionnel** : Le rendez-vous apparaît dans son agenda, avec synchronisation possible.
 

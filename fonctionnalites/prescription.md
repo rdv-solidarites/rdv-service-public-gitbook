@@ -26,9 +26,9 @@ Si l’agent a besoin de plus d’informations sur le contexte du rendez-vous, i
 
 Les trois acteurs sont informés du rendez-vous par notifications :
 
-* Le prescripteur reçoit un e-mail confirmant le rendez-vous pour l’usager.
+* Le prescripteur reçoit un email confirmant le rendez-vous pour l’usager.
 * L’usager reçoit une confirmation de rendez-vous ainsi qu’un rappel 48 heures avant la rencontre avec le professionnel.
-* Le professionnel voit le rendez-vous apparaître directement dans son agenda. Selon la configuration de synchronisation, il peut également recevoir un e-mail ou voir le rendez-vous s’importer automatiquement dans son agenda externe.
+* Le professionnel voit le rendez-vous apparaître directement dans son agenda. Selon la configuration de synchronisation, il peut également recevoir un email ou voir le rendez-vous s’importer automatiquement dans son agenda externe.
 
 ### Que doit faire un prescripteur ?
 
@@ -44,7 +44,7 @@ Pour prendre rendez-vous pour un usager, le prescripteur devra sélectionner :
 Après avoir choisi le motif et le créneau, le prescripteur doit cliquer sur _**« Je suis un prescripteur qui oriente un bénéficiaire »**_. Il sera ensuite invité à saisir ses coordonnées, puis celles de l’usager. Une fois toutes ces informations renseignées, il pourra _**confirmer le rendez-vous**_. Un récapitulatif du rendez-vous sera généré à la fin du processus.
 
 {% hint style="info" %}
-**Une fois le rendez-vous planifié, le prescripteur peut l’annuler (depuis la page de confirmation ou via le lien reçu par e-mail), mais il ne peut pas le modifier. L’agent et l’usager peuvent l’annuler ou le modifier.**
+**Une fois le rendez-vous planifié, le prescripteur peut l’annuler (depuis la page de confirmation ou via le lien reçu par email), mais il ne peut pas le modifier. L’agent et l’usager peuvent l’annuler ou le modifier.**
 {% endhint %}
 
 ## Prescription interne

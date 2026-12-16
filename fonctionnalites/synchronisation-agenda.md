@@ -15,13 +15,13 @@ RDV Service Public propose différents mécanismes de synchronisation. Voici que
 * Pour protéger les données personnelles de vos usagers, les événements envoyés à votre logiciel de calendrier externe ne contiennent par défaut que le motif, l’adresse du rendez-vous et un lien vers les détails dans RDV Service Public. Seule la synchronisation CalDAV permet, si vous le choisissez, d’y inclure les données personnelles liées au rendez-vous ;
 * Nous synchronisons les créations, changements et annulations depuis RDV Service Public vers les logiciels de calendrier externes. Si vous supprimez un RDV depuis votre logiciel de calendrier externe, cela ne sera pas répercuté dans RDV Service Public et l’usager n’en sera pas averti. Avec la synchronisation CalDAV, les événements de votre agenda externe rendent en plus les créneaux correspondants indisponibles dans RDV Service Public.
 
-#### **Synchronisation par e-mail**
+#### **Synchronisation par email**
 
-Cette synchronisation envoie un e-mail pour chaque création, modification ou annulation de RDV.
+Cette synchronisation envoie un email pour chaque création, modification ou annulation de RDV.
 
-Chaque e-mail contient une pièce jointe au format ICS, un format largement supporté. Votre logiciel de calendrier externe reconnaîtra ces e-mails et mettra automatiquement à jour les événements dans votre calendrier. Certains logiciels de calendrier demandent « d’accepter » chaque modification.
+Chaque email contient une pièce jointe au format ICS, un format largement supporté. Votre logiciel de calendrier externe reconnaîtra ces emails et mettra automatiquement à jour les événements dans votre calendrier. Certains logiciels de calendrier demandent « d’accepter » chaque modification.
 
-Vous pouvez modifier vos préférences de notifications e-mail dans le menu « Préférences de notifications », accessible en cliquant sur votre nom en haut à droite de l’écran.
+Vous pouvez modifier vos préférences de notifications email dans le menu « Préférences de notifications », accessible en cliquant sur votre nom en haut à droite de l’écran.
 
 #### **Synchronisation Outlook (Microsoft 365)**
 
@@ -70,7 +70,7 @@ Elle permet de synchroniser les événements de votre agenda RDV Service Public 
 
 Afin d’effectuer la synchronisation avec La Suite, il est nécessaire de créer un mot de passe dédié.
 
-Il faut d’abord se rendre dans les paramètres de Messagerie, qui est l’agenda de La Suite numérique :
+Il faut d’abord se rendre dans les paramètres de Messagerie, qui est l’agenda de La Suite Numérique :
 
 ```
 Réglages → Sécurité → Mots de passe d’applications.
@@ -102,7 +102,7 @@ Puis cliquez sur « _Connecter mon agenda via CalDAV_ ».
 
 Dans le formulaire qui s’affiche, renseignez les informations suivantes :
 
-* **Nom d’utilisateur** : votre adresse e-mail utilisée pour la connexion à votre compte de La Suite.
+* **Nom d’utilisateur** : votre adresse email utilisée pour la connexion à votre compte de La Suite.
 * **Mot de passe** : le mot de passe généré dans l’étape 1.
 * **URL de l’agenda CalDAV** : [https://messagerie.numerique.gouv.fr/dav/caldav](https://messagerie.numerique.gouv.fr/dav/caldav)
 
@@ -170,7 +170,7 @@ Le code source de RDV Service Public est accessible en open source sur [GitHub (
 
 Les raisons de ce genre de problèmes dépendent du type de synchronisation avec votre calendrier externe (voir question précédente).
 
-Le mécanisme de synchronisation le plus répandu est celui utilisant les e-mails avec des pièces jointes ICS. Dans ce cas, la raison la plus fréquente pour laquelle une partie des RDV ne se synchronise pas c’est que vos préférences de notifications par e-mail sont trop restrictives.
+Le mécanisme de synchronisation le plus répandu est celui utilisant les emails avec des pièces jointes ICS. Dans ce cas, la raison la plus fréquente pour laquelle une partie des RDV ne se synchronise pas c’est que vos préférences de notifications par email sont trop restrictives.
 
 <figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 

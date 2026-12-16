@@ -10,15 +10,15 @@ icon: message-question
 
 <summary><strong>Comment recevoir des notifications d’alertes de rendez-vous ?</strong></summary>
 
-Vous trouverez toutes les informations pour configurer vos préférences de notification ici : [#notifications-e-mail-de-rendez-vous](../fonctionnalites/notifications-agents.md#notifications-e-mail-de-rendez-vous "mention")
+Vous trouverez toutes les informations pour configurer vos préférences de notification ici : [#notifications-email-de-rendez-vous](../fonctionnalites/notifications-agents.md#notifications-email-de-rendez-vous "mention")
 
 </details>
 
 <details>
 
-<summary><strong>Je ne reçois pas les e-mails de RDV·SP. Comment y remédier ?</strong></summary>
+<summary><strong>Je ne reçois pas les emails de RDV·SP. Comment y remédier ?</strong></summary>
 
-Plusieurs sources de problèmes peuvent expliquer que vous ne receviez pas nos mails. Vous trouverez un accompagnement détaillé ici : [#problemes-de-reception-des-e-mails-envoyes-par-rdv-service-public](../fonctionnalites/notifications-agents.md#problemes-de-reception-des-e-mails-envoyes-par-rdv-service-public "mention")
+Plusieurs sources de problèmes peuvent expliquer que vous ne receviez pas nos mails. Vous trouverez un accompagnement détaillé ici : [#problemes-de-reception-des-emails-envoyes-par-rdv-service-public](../fonctionnalites/notifications-agents.md#problemes-de-reception-des-emails-envoyes-par-rdv-service-public "mention")
 
 </details>
 
@@ -110,9 +110,9 @@ Non, le modèle SMS n’est pas modifiable. Plus de détails ici : [#modificatio
 
 <details>
 
-<summary><strong>Quand sont envoyées les notifications SMS et e-mail des usagers ?</strong></summary>
+<summary><strong>Quand sont envoyées les notifications SMS et email des usagers ?</strong></summary>
 
-Vous trouverez le détail des envois de notifications usagers ici : [#envoi-des-notifications-sms-et-e-mail-aux-usagers](../fonctionnalites/notifications-usagers.md#envoi-des-notifications-sms-et-e-mail-aux-usagers "mention")
+Vous trouverez le détail des envois de notifications usagers ici : [#envoi-des-notifications-sms-et-email-aux-usagers](../fonctionnalites/notifications-usagers.md#envoi-des-notifications-sms-et-email-aux-usagers "mention")
 
 </details>
 

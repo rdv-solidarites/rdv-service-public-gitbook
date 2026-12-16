@@ -56,9 +56,9 @@ Vous avez également la possibilité de programmer des indisponibilités récurr
 
 Vous pouvez configurer vos préférences de notification en cliquant sur votre nom en haut à droite, puis sur _**Préférences de notifications**_.
 
-Depuis ce menu, vous pouvez configurer vos préférences de notification. Plusieurs options s’offrent à vous. Vous pouvez recevoir des notifications par e-mail lorsqu’un rendez-vous est ajouté, modifié ou annulé dans un agenda. Elle répond au besoin des agents souhaitant être alertés en cas de changement dans leur planning.
+Depuis ce menu, vous pouvez configurer vos préférences de notification. Plusieurs options s’offrent à vous. Vous pouvez recevoir des notifications par email lorsqu’un rendez-vous est ajouté, modifié ou annulé dans un agenda. Elle répond au besoin des agents souhaitant être alertés en cas de changement dans leur planning.
 
-Chaque e-mail contient une pièce jointe au format `.ics`, compatible avec la plupart des logiciels de calendrier. Votre calendrier externe reconnaîtra automatiquement ces mises à jour, bien que certains logiciels demandent une validation manuelle des modifications.
+Chaque email contient une pièce jointe au format `.ics`, compatible avec la plupart des logiciels de calendrier. Votre calendrier externe reconnaîtra automatiquement ces mises à jour, bien que certains logiciels demandent une validation manuelle des modifications.
 
 </details>
 
@@ -107,7 +107,7 @@ Une fois sur la plateforme, ils pourront :
 Deux options d’identification :
 
 1. **FranceConnect** : les informations de contact sont récupérées automatiquement. C’est le parcours le plus rapide et sécurisé.
-2. **Code de connexion par e-mail** : si l’usager ne passe pas par FranceConnect, il renseigne son prénom, son nom et son adresse e-mail. Il reçoit alors un code de connexion par e-mail, qu’il saisit pour finaliser son rendez-vous.
+2. **Code de connexion par email** : si l’usager ne passe pas par FranceConnect, il renseigne son prénom, son nom et son adresse email. Il reçoit alors un code de connexion par email, qu’il saisit pour finaliser son rendez-vous.
 
 Si votre organisation ouvre la prise de rendez-vous aux professionnels, ceux-ci peuvent également s’identifier avec **ProConnect**.
 
@@ -153,10 +153,10 @@ Si plusieurs agents sont disponibles sur le même créneau et motif, la premièr
 
 Les doublons peuvent apparaître lorsque :
 
-* Un professionnel crée une fiche **sans e-mail**, puis l’usager crée un compte avec une adresse e-mail.
+* Un professionnel crée une fiche **sans email**, puis l’usager crée un compte avec une adresse email.
 * Une faute de frappe lors d’une recherche fait croire qu’aucune fiche n’existe.
 
-**L’outil ne fusionne pas automatiquement les fiches, car l’unicité repose uniquement sur l’e-mail.**
+**L’outil ne fusionne pas automatiquement les fiches, car l’unicité repose uniquement sur l’email.**
 
 Pour fusionner des fiches usagers :
 

@@ -61,11 +61,11 @@ Pour inviter un agent :
 * Allez dans _**Configuration**_ puis _**Agents**_
 * Cliquez sur _**Inviter un agent**_
 * Choisissez un niveau d’accès
-* Entrez l’adresse e-mail de l’agent
+* Entrez l’adresse email de l’agent
 * Enfin, sélectionnez un service auquel associer l’agent
 * Il recevra une invitation pour créer son compte. Une fois l’invitation acceptée, l’agent devra créer un mot de passe pour se connecter
 
-**Si vous invitez un agent dans plusieurs organisations, chaque invitation sera validée automatiquement après la première, sans nouvel e-mail d’invitation.**
+**Si vous invitez un agent dans plusieurs organisations, chaque invitation sera validée automatiquement après la première, sans nouvel email d’invitation.**
 
 ## Modification du service d’un agent
 

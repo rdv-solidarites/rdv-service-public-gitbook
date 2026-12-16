@@ -14,7 +14,7 @@ Vous trouverez ici une aide et des explications sur la configuration d’une org
 
 <summary><strong>Quels sont les différents niveaux d’accès ?</strong></summary>
 
-Vous pouvez ouvrir des accès aux agents de votre administration. Les agents pourront alors disposer d’un compte RDV Service Public en se connectant via un e-mail et un mot de passe ou en utilisant [ProConnect](https://www.proconnect.gouv.fr).
+Vous pouvez ouvrir des accès aux agents de votre administration. Les agents pourront alors disposer d’un compte RDV Service Public en se connectant via un email et un mot de passe ou en utilisant [ProConnect](https://www.proconnect.gouv.fr).
 
 Vous trouverez des options de configurations organisées en 2 étapes :
 
@@ -48,7 +48,7 @@ Ce niveau donne à l’agent des droits étendus :
 **Intervenant**\
 Le statut intervenant fonctionne différemment des deux précédents :
 
-* Il **n’est pas lié à une adresse e-mail** ;
+* Il **n’est pas lié à une adresse email** ;
 * Sa création génère un **agenda autonome**, que vous pouvez nommer librement ;
 * Cet agenda est ensuite **géré par les autres agents** de l’organisation.
 
@@ -69,7 +69,7 @@ Un agent d’accueil (anciennement agent étant affecté au service secrétariat
 
 #### **Services**
 
-Après avoir défini le niveau de droit et renseigné l’adresse e-mail ou un nom, vous devez l’associer au service auquel il est rattaché. Rattacher un agent à un service, c’est lui donner accès aux motifs et aux agendas agents associés à ce service.
+Après avoir défini le niveau de droit et renseigné l’adresse email ou un nom, vous devez l’associer au service auquel il est rattaché. Rattacher un agent à un service, c’est lui donner accès aux motifs et aux agendas agents associés à ce service.
 
 {% hint style="success" %}
 **Il est possible de rattacher un agent à plusieurs services**.
@@ -95,7 +95,7 @@ Si un changement est nécessaire :
 Les lieux permettent d’associer les disponibilités des plages d’ouverture des agents à des adresses de rendez-vous.
 
 {% hint style="success" %}
-**L’adresse du rendez-vous est communiquée dans chaque notification SMS et e-mails**
+**L’adresse du rendez-vous est communiquée dans chaque notification SMS et emails**
 {% endhint %}
 
 Vous pouvez créer **autant de lieux que nécessaire** pour votre organisation. Cette fonctionnalité vous permet d’ajouter des lieux **supplémentaires**, en plus du **lieu principal**.
@@ -121,7 +121,7 @@ Une fois renseignées, ces informations seront **mises à disposition des usager
 * besoin d’informations complémentaires,
 * demande de modification, etc.
 
-Ces éléments seront ensuite visibles dans les **récapitulatifs de rendez-vous**, accessibles depuis les **notifications e-mail ou SMS**, afin de faciliter la prise de contact si nécessaire.
+Ces éléments seront ensuite visibles dans les **récapitulatifs de rendez-vous**, accessibles depuis les **notifications email ou SMS**, afin de faciliter la prise de contact si nécessaire.
 
 </details>
 
@@ -146,7 +146,7 @@ Vous y trouverez un **lien URL unique** : c’est par ce lien que les usagers po
 Vous pouvez diffuser cette URL sur :
 
 * Votre **site internet** ;
-* Vos communications par **e-mail** ;
+* Vos communications par **email** ;
 * Tout autre support destiné à informer les usagers.
 
 </details>

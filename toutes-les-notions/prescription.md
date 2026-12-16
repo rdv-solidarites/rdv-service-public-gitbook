@@ -84,9 +84,9 @@ Il existe deux entrées pour accéder au parcours de prise de rendez-vous :
 
 Une fois que vous avez reçu le lien, sélectionnez les éléments du rendez-vous dans cet ordre : le service, le motif, le lien, puis le créneau.
 
-Lors de l’identification, cliquez sur "**Je suis un prescripteur qui oriente un bénéficiaire**" via ce lien. Ensuite, veuillez renseigner vos coordonnées. Le nom, le prénom et l’adresse e-mail professionnelle sont des champs obligatoires. Quant au numéro de téléphone, il est fortement recommandé. Ces informations seront visibles par l’agent chargé de la gestion du rendez-vous, lui permettant ainsi de revenir vers le prescripteur en cas de questions sur le contexte du rendez-vous, par exemple.
+Lors de l’identification, cliquez sur "**Je suis un prescripteur qui oriente un bénéficiaire**" via ce lien. Ensuite, veuillez renseigner vos coordonnées. Le nom, le prénom et l’adresse email professionnelle sont des champs obligatoires. Quant au numéro de téléphone, il est fortement recommandé. Ces informations seront visibles par l’agent chargé de la gestion du rendez-vous, lui permettant ainsi de revenir vers le prescripteur en cas de questions sur le contexte du rendez-vous, par exemple.
 
-Ensuite, il est nécessaire de renseigner les coordonnées de l’usager et confirmer le rendez-vous. Une fois confirmé, vous recevrez une notification par e-mail confirmant cette mise en relation
+Ensuite, il est nécessaire de renseigner les coordonnées de l’usager et confirmer le rendez-vous. Une fois confirmé, vous recevrez une notification par email confirmant cette mise en relation
 
 ## FAQ
 
@@ -94,9 +94,9 @@ Ensuite, il est nécessaire de renseigner les coordonnées de l’usager et conf
 
 La prescription implique trois acteurs : le prescripteur, l’usager et l’agent. Tous ces acteurs sont informés du rendez-vous par notifications.
 
-* Le prescripteur reçoit une notification par e-mail confirmant le rendez-vous pour l’usager.
+* Le prescripteur reçoit une notification par email confirmant le rendez-vous pour l’usager.
 * L’usager reçoit une confirmation de rendez-vous ainsi qu’un rappel 48 h avant le rendez-vous avec le professionnel.
-* Le professionnel voit le rendez-vous apparaître directement dans son agenda. Selon la configuration de synchronisation, il peut également recevoir un e-mail ou voir le rendez-vous être importé automatiquement dans son agenda externe.
+* Le professionnel voit le rendez-vous apparaître directement dans son agenda. Selon la configuration de synchronisation, il peut également recevoir un email ou voir le rendez-vous être importé automatiquement dans son agenda externe.
 
 ### Est-il possible pour un prescripteur d’annuler ou de modifier un RDV ?
 
@@ -113,7 +113,7 @@ La modification d’un rendez-vous n’est actuellement pas possible pour les pr
 
 ### Est-il possible de contacter un prescripteur ?
 
-Dans le cas où l’agent a besoin de plus d’informations sur le contexte de la prise de rendez-vous, il peut contacter le prescripteur en utilisant les informations laissées par ce dernier (au minimum, son adresse e-mail professionnelle, et idéalement, son numéro de téléphone). L’agent peut retrouver les coordonnées du prescripteur en suivant ce chemin :
+Dans le cas où l’agent a besoin de plus d’informations sur le contexte de la prise de rendez-vous, il peut contacter le prescripteur en utilisant les informations laissées par ce dernier (au minimum, son adresse email professionnelle, et idéalement, son numéro de téléphone). L’agent peut retrouver les coordonnées du prescripteur en suivant ce chemin :
 
 Sélectionnez le rendez-vous (soit en double-cliquant sur l’agenda, soit depuis la liste des RDV) → Dirigez-vous vers “Rendez-vous pris par” et cliquez sur le nom du prescripteur. Vous y retrouvez l’identité et les informations pour contacter le prescripteur.
 

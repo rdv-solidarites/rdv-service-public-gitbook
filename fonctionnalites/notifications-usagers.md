@@ -8,22 +8,22 @@ icon: comment-sms
 
 Le modèle SMS n’est pas modifiable : le nombre de caractères pour les SMS est limité. Aussi certaines informations comme le nom du motif peut porter atteinte à l’usager. Nous avons donc fait le choix de limiter les informations présentes dans le SMS.
 
-## Envoi des notifications SMS et e-mail aux usagers
+## Envoi des notifications SMS et email aux usagers
 
 Cette fonctionnalité permet d’automatiser les informations de rendez-vous à vos usagers. Elle répond à plusieurs besoins agents et usagers. Elle permet de diminuer l’absentéisme et d’éviter les manipulations de rappel chronophages pour les agents. Elle permet aussi à l’usager de garder une trace des informations du rendez-vous dans son téléphone.
 
 Plusieurs actions déclenchent l’envoi de SMS :
 
-* Une notification de **confirmation** est envoyée immédiatement après la création du rendez-vous. Exception pour le SMS : si l’usager prend rendez-vous en autonomie depuis son compte et que le rendez-vous a lieu dans plus de 48 h, il ne reçoit pas de SMS de confirmation (il recevra le SMS de rappel 48 h avant). L’e-mail de confirmation est toujours envoyé.
+* Une notification de **confirmation** est envoyée immédiatement après la création du rendez-vous. Exception pour le SMS : si l’usager prend rendez-vous en autonomie depuis son compte et que le rendez-vous a lieu dans plus de 48 h, il ne reçoit pas de SMS de confirmation (il recevra le SMS de rappel 48 h avant). L’email de confirmation est toujours envoyé.
 * Une notification de **rappel** est envoyée à l’usager 48h avant le rendez-vous, y compris les dimanches et jours fériés.
 * Une notification de **rendez-vous modifié** : l’usager reçoit immédiatement une notification en cas de modification du rendez-vous.
 * Une notification de **rendez-vous annulé** : l’usager reçoit immédiatement une notification en cas d’annulation du rendez-vous. Si l’usager est à l’origine de l’annulation, il doit le faire au moins 4 heures avant l’heure prévue du rendez-vous.
 
 ## Ajout d’instructions dans les notifications aux usagers
 
-Il est possible d’ajouter des instructions dans les notifications par e-mail que recevront les usagers. Ces instructions peuvent être personnalisées motif par motif.
+Il est possible d’ajouter des instructions dans les notifications par email que recevront les usagers. Ces instructions peuvent être personnalisées motif par motif.
 
-Pour ajouter des instructions dans la notification par e-mail :
+Pour ajouter des instructions dans la notification par email :
 
 * Ouvrez le motif depuis _**Configuration**_ puis _**Motifs de rendez-vous**_
 * Dans la section _**Consignes à destination de l’usager**_, cliquez sur _**Modifier la section**_
@@ -32,12 +32,12 @@ Pour ajouter des instructions dans la notification par e-mail :
 Ces informations apparaîtront à 3 niveaux :
 
 * Dans le dernier écran de confirmation du parcours usager
-* Dans la notification e-mail de création et de rappel usager
+* Dans la notification email de création et de rappel usager
 * Dans la note d’information accessible depuis l’URL du SMS
 
 ## Actions possibles depuis le SMS de l’usager
 
-Chaque usager recevra une notification par SMS et/ou e-mail.
+Chaque usager recevra une notification par SMS et/ou email.
 
 * Le SMS contiendra un lien _**Infos/Annulation**_.
 * En cliquant dessus, il accèdera à une page web où il devra saisir les trois premières lettres de son nom de famille.

@@ -26,17 +26,17 @@ En tant qu’**Administrateur d’Espace**, vous avez la possibilité d’invite
 
 Pour inviter un agent :
 
-1. Saisissez l’adresse e-mail de l’agent.
+1. Saisissez l’adresse email de l’agent.
 2. Sélectionnez le ou les services auxquels il sera affecté.
 3. Associez-le à la ou aux organisations concernées.
 
 {% hint style="danger" %}
-**Vous devez inviter les agents individuellement. Il n’est pas possible d’envoyer des invitations à plusieurs adresses e-mail simultanément.**
+**Vous devez inviter les agents individuellement. Il n’est pas possible d’envoyer des invitations à plusieurs adresses email simultanément.**
 
 **L’invitation doit être validée par l’agent dans un délai d’une semaine. Passé ce délai, vous devrez procéder à une nouvelle invitation.**
 {% endhint %}
 
-Une fois l’invitation envoyée, l’agent recevra un e-mail contenant un lien lui permettant de rejoindre votre espace.\
+Une fois l’invitation envoyée, l’agent recevra un email contenant un lien lui permettant de rejoindre votre espace.\
 L’agent devra obligatoirement valider cette invitation avant que vous puissiez gérer ses paramètres.
 
 #### Gérer les droits d’accès des agents
@@ -174,7 +174,7 @@ Un motif peut être ouvert ou non à la prise de rendez-vous en ligne. Vous pouv
 
 Dès lors que vous ouvrez la prise de rendez-vous en ligne pour un motif, vous accéderez à des options de configurations supplémentaires liées au **délais minimum et maximum de réservation** (section _**Options de réservation**_). En configurant ces options, vous pouvez limiter la visibilité des disponibilités des plages de disponibilités des agents dans le parcours de prise de rendez-vous en ligne.
 
-Aussi, vous pouvez offrir la possibilité à vos usagers de **modifier leur créneau de rendez-vous en autonomie**. Un bouton « Déplacer le RDV » s’affichera depuis leur récapitulatif de rendez-vous accessible depuis les notifications e-mail et SMS.
+Aussi, vous pouvez offrir la possibilité à vos usagers de **modifier leur créneau de rendez-vous en autonomie**. Un bouton « Déplacer le RDV » s’affichera depuis leur récapitulatif de rendez-vous accessible depuis les notifications email et SMS.
 
 ***
 
@@ -185,7 +185,7 @@ Vous pouvez personnaliser des instructions de rendez-vous, motif par motif. Vous
 Cette fonctionnalité permet de faire afficher ces instructions :
 
 * **Avant le rendez-vous** (champ _Instructions à accepter avant la prise du rendez-vous_) : dans le parcours en ligne, avant qu’un usager sélectionne un créneau
-* **Après le rendez-vous** (champ _Indications affichées après la confirmation du rendez-vous_) : dans l’écran de confirmation du rendez-vous ainsi que dans la notification SMS, via l’URL _info/annulation_ et dans la notification e-mail, via le champ _informations supplémentaires_
+* **Après le rendez-vous** (champ _Indications affichées après la confirmation du rendez-vous_) : dans l’écran de confirmation du rendez-vous ainsi que dans la notification SMS, via l’URL _info/annulation_ et dans la notification email, via le champ _informations supplémentaires_
 
 </details>
 

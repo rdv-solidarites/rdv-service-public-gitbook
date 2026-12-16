@@ -20,7 +20,7 @@ Une fois renseignées, ces informations seront **mises à disposition des usager
 * besoin d’informations complémentaires,
 * demande de modification, etc.
 
-Ces éléments seront ensuite visibles dans les **récapitulatifs de rendez-vous**, accessibles depuis les **notifications e-mail ou SMS**, afin de faciliter la prise de contact si nécessaire.
+Ces éléments seront ensuite visibles dans les **récapitulatifs de rendez-vous**, accessibles depuis les **notifications email ou SMS**, afin de faciliter la prise de contact si nécessaire.
 
 ## Création d’une organisation
 

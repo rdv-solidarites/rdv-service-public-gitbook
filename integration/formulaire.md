@@ -49,7 +49,7 @@ Cliquez [ici](https://www.demarches-simplifiees.fr/commencer/demande-d-inscripti
 {% step %}
 **Publiez un formulaire sur&#x20;**_**Démarches Simplifiés**_&#x20;
 
-Vous générez un formulaire complet, intégrant tous les champs nécessaires à un dossier : nom, prénom, e-mail, adresse, zones de texte libre, pièces jointes, etc. Ce formulaire est ensuite facilement accessible pour vos usagers via un lien web.
+Vous générez un formulaire complet, intégrant tous les champs nécessaires à un dossier : nom, prénom, email, adresse, zones de texte libre, pièces jointes, etc. Ce formulaire est ensuite facilement accessible pour vos usagers via un lien web.
 {% endstep %}
 
 {% step %}

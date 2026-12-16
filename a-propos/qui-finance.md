@@ -6,10 +6,10 @@ icon: sack-dollar
 
 ## **Le modèle financier**
 
-RDV Service Public est une solution numérique portée et financée par la [Direction Interministérielle du Numérique](https://www.numerique.gouv.fr/dinum/) (DINUM) et l’[Agence nationale de la cohésion des territoires](https://agence-cohesion-territoires.gouv.fr/) (ANCT). Ces deux administrations sont les principaux sponsors de la solution. Elles apportent à la fois le financement et une vision stratégique : la **DINUM** pour le volet État et l’**ANCT** pour le volet collectivités territoriales. Notre solution présente 2 catégories de dépenses :
+RDV Service Public est une solution numérique portée et financée par la [Direction Interministérielle du Numérique](https://www.numerique.gouv.fr/dinum/) (DINUM) et l’[Agence Nationale de la Cohésion des Territoires](https://agence-cohesion-territoires.gouv.fr/) (ANCT). Ces deux administrations sont les principaux sponsors de la solution. Elles apportent à la fois le financement et une vision stratégique : la **DINUM** pour le volet État et l’**ANCT** pour le volet collectivités territoriales. Notre solution présente 2 catégories de dépenses :
 
 * Des dépenses d’**investissement** (≈ 90%) pour le développement et l’amélioration continue de la solution
-* Des dépenses de **fonctionnement** (≈ 10%) pour la maintenance, l’hébergement, les e-mails et les SMS.
+* Des dépenses de **fonctionnement** (≈ 10%) pour la maintenance, l’hébergement, les emails et les SMS.
 
 ## **Petite administration**
 

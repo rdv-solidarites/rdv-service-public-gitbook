@@ -41,7 +41,7 @@ Nous sommes une équipe de 11 personnes au service du rendez-vous 🗓️
 
 ## L’identité
 
-RDV Service Public est une solution numérique qui suit la méthode [beta.gouv.fr](http://beta.gouv.fr/), portée par la [direction interministérielle du Numérique](https://www.numerique.gouv.fr/dinum/) et l’[Agence nationale de la cohésion des territoires](https://agence-cohesion-territoires.gouv.fr/). D’autres partenaires financent et utilisent la solution dans la logique du commun numérique !
+RDV Service Public est une solution numérique qui suit la méthode [beta.gouv.fr](http://beta.gouv.fr/), portée par la [Direction Interministérielle du Numérique](https://www.numerique.gouv.fr/dinum/) et l’[Agence Nationale de la Cohésion des Territoires](https://agence-cohesion-territoires.gouv.fr/). D’autres partenaires financent et utilisent la solution dans la logique du commun numérique !
 
 #### Notre vision
 

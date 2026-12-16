@@ -29,10 +29,10 @@ Une fois créée, la fiche contient :
 
 Les doublons peuvent apparaître lorsque :
 
-* Un professionnel crée une fiche **sans e-mail**, puis l’usager crée un compte avec une adresse e-mail.
+* Un professionnel crée une fiche **sans email**, puis l’usager crée un compte avec une adresse email.
 * Une faute de frappe lors d’une recherche fait croire qu’aucune fiche n’existe.
 
-**L’outil ne fusionne pas automatiquement les fiches, car l’unicité repose uniquement sur l’e-mail.**
+**L’outil ne fusionne pas automatiquement les fiches, car l’unicité repose uniquement sur l’email.**
 
 Pour fusionner des fiches usagers :
 
