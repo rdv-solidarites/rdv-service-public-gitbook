@@ -4,7 +4,7 @@ icon: share-nodes
 
 # La prescription
 
-## Comment utiliser la prescription externe ?
+## Prescription externe
 
 La fonctionnalité prescripteur permet à un partenaire extérieur à votre organisation (une association, une administration, une collectivité) de planifier un rendez-vous pour un usager dans vos disponibilités. Cette fonctionnalité a été développée pour permettre à des entités administratives différentes de rediriger des usagers d'un rendez-vous à l'autre. L'objectif est de **faciliter** et **accélérer** le parcours des usagers.
 
@@ -47,7 +47,7 @@ Après avoir choisi le motif et le créneau, le prescripteur doit cliquer sur _*
 **Une fois le rendez-vous planifié, le prescripteur peut l'annuler (depuis la page de confirmation ou via le lien reçu par email), mais il ne peut pas le modifier. L'agent et l'usager peuvent l'annuler ou le modifier.**
 {% endhint %}
 
-## Comment utiliser la prescription interne ?
+## Prescription interne
 
 La prescription interne permet aux agents de partager leurs disponibilités et de planifier des rendez-vous dans toutes les organisations de votre espace.
 

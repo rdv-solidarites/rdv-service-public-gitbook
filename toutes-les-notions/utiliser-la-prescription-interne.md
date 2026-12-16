@@ -6,4 +6,4 @@ icon: circle-check
 
 Consultez la documentation ici :&#x20;
 
-[https://aide.rdv-service-public.fr/documentation-utilisateur/faq#comment-utiliser-la-prescription-interne](https://aide.rdv-service-public.fr/documentation-utilisateur/faq#comment-utiliser-la-prescription-interne)
+[#prescription-interne](../fonctionnalites/prescription.md#prescription-interne "mention")

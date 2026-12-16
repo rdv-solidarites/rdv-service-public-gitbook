@@ -334,7 +334,7 @@ Seul un agent admin d’espace peut créer une organisation. Plus de détails ic
 
 <summary><strong>Comment utiliser la prescription externe ?</strong></summary>
 
-Vous trouverez la procédure pour utiliser la prescription externe ici : [#comment-utiliser-la-prescription-externe](../fonctionnalites/prescription.md#comment-utiliser-la-prescription-externe "mention")
+Vous trouverez la procédure pour utiliser la prescription externe ici : [#prescription-externe](../fonctionnalites/prescription.md#prescription-externe "mention")
 
 </details>
 
@@ -342,6 +342,6 @@ Vous trouverez la procédure pour utiliser la prescription externe ici : [#comme
 
 <summary><strong>Comment utiliser la prescription interne ?</strong></summary>
 
-Vous trouverez la procédure pour utiliser la prescription interne ici : [#comment-utiliser-la-prescription-interne](../fonctionnalites/prescription.md#comment-utiliser-la-prescription-interne "mention")
+Vous trouverez la procédure pour utiliser la prescription interne ici : [#prescription-interne](../fonctionnalites/prescription.md#prescription-interne "mention")
 
 </details>
