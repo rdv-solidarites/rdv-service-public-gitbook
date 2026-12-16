@@ -290,7 +290,7 @@ Oui, mais seul un agent admin d’espace peut modifier des motifs en masse. Plus
 
 <summary><strong>À quoi servent les services ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#a-quoi-servent-les-services](../fonctionnalites/services.md#a-quoi-servent-les-services "mention")
+Vous trouverez la réponse à cette question ici : [#role-des-services](../fonctionnalites/services.md#role-des-services "mention")
 
 </details>
 
@@ -298,7 +298,7 @@ Vous trouverez la réponse à cette question ici : [#a-quoi-servent-les-services
 
 <summary><strong>Comment utiliser les services ?</strong></summary>
 
-Vous trouverez la procédure pour utiliser les services ici : [#comment-utiliser-les-services](../fonctionnalites/services.md#comment-utiliser-les-services "mention")
+Vous trouverez la procédure pour utiliser les services ici : [#activation-et-utilisation-des-services](../fonctionnalites/services.md#activation-et-utilisation-des-services "mention")
 
 </details>
 

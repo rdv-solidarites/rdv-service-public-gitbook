@@ -4,7 +4,7 @@ icon: briefcase
 
 # Les services
 
-## À quoi servent les services ?
+## Rôle des services
 
 Les **services** servent à organiser votre espace et vos organisations en sous-ensembles distincts, chacun avec ses propres **agents** et **motifs**. Concrètement, ils permettent :
 
@@ -24,7 +24,7 @@ Avec **services** activés :
 * Chaque service dispose de ses propres **motifs** (par exemple : “Demande de carte d’identité” pour l’État civil, “Permis de construire” pour l’Urbanisme).
 * Vous associez ensuite vos **agents** aux services concernés : les agents de l’État civil ne verront que les motifs qui leur sont liés, et ainsi de suite.
 
-## Comment utiliser les services ?
+## Activation et utilisation des services
 
 Par défaut, lors de la création de votre compte, aucun service ne sera actif dans votre espace.
 
