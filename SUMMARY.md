@@ -13,6 +13,14 @@
 * [Configurer son organisation](documentation-utilisateur/configurer-son-organisation.md)
 * [Gérer et planifier des rendez-vous](documentation-utilisateur/gerer-et-planifier-des-rendez-vous.md)
 
+## Fonctionnalités
+
+```yaml
+collapsed: true
+```
+
+* [Notifications agents](fonctionnalites/notifications-agents.md)
+
 ## Intégration
 
 * [Formulaire](integration/formulaire.md)
@@ -32,6 +40,10 @@
 * [Nouveautés et feuille de route](a-propos/nouveautes-et-feuille-de-route.md)
 
 ## Toutes les notions
+
+```yaml
+hidden: true
+```
 
 * [Utiliser la prescription externe](toutes-les-notions/utiliser-la-prescription-externe.md)
 * [Synchronisation Outlook (Microsoft 365)](toutes-les-notions/synchronisation-outlook-microsoft-365.md)
