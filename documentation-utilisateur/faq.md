@@ -264,7 +264,7 @@ Vous trouverez la procédure pour supprimer un agent ici : [#suppression-dun-age
 
 <summary><strong>À</strong> <strong>quoi servent les motifs ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#a-quoi-servent-les-motifs](../fonctionnalites/motifs.md#a-quoi-servent-les-motifs "mention")
+Vous trouverez la réponse à cette question ici : [#role-des-motifs](../fonctionnalites/motifs.md#role-des-motifs "mention")
 
 </details>
 
@@ -272,7 +272,7 @@ Vous trouverez la réponse à cette question ici : [#a-quoi-servent-les-motifs](
 
 <summary><strong>Puis-je dupliquer des motifs dans une nouvelle organisation ?</strong></summary>
 
-Vous trouverez la procédure pour dupliquer un motif dans une autre organisation ici : [#puis-je-dupliquer-des-motifs-dans-une-nouvelle-organisation](../fonctionnalites/motifs.md#puis-je-dupliquer-des-motifs-dans-une-nouvelle-organisation "mention")
+Vous trouverez la procédure pour dupliquer un motif dans une autre organisation ici : [#duplication-de-motifs-dans-une-autre-organisation](../fonctionnalites/motifs.md#duplication-de-motifs-dans-une-autre-organisation "mention")
 
 </details>
 
@@ -280,7 +280,7 @@ Vous trouverez la procédure pour dupliquer un motif dans une autre organisation
 
 <summary><strong>Puis-je modifier des motifs en masse ?</strong></summary>
 
-Vous trouverez la procédure pour modifier des motifs en masse ici : [#puis-je-modifier-des-motifs-en-masse](../fonctionnalites/motifs.md#puis-je-modifier-des-motifs-en-masse "mention")
+Vous trouverez la procédure pour modifier des motifs en masse ici : [#modification-de-motifs-en-masse](../fonctionnalites/motifs.md#modification-de-motifs-en-masse "mention")
 
 </details>
 

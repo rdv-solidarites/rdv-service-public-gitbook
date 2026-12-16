@@ -4,11 +4,11 @@ icon: tags
 
 # Les motifs
 
-## À quoi servent les motifs ?
+## Rôle des motifs
 
 Le motif est la raison du rendez-vous. Il permet de catégoriser les prises de rendez-vous, d’informer l’agent sur le contenu attendu et d’affiner les options (présentiel, téléphone, visio, option de prise de rendez-vous en ligne). Il permet également une configuration fine des disponibilités des agents selon leurs compétences ou capacités dans leurs plages d'ouverture.
 
-## Puis-je dupliquer des motifs dans une nouvelle organisation ?
+## Duplication de motifs dans une autre organisation
 
 Vous pouvez dupliquer des motifs déjà créé dans une autre organisation. Cette fonctionnalité permet de répliquer une configuration dans une autre organisation en s'évitant de créer de nouveau tous les motifs.
 
@@ -19,9 +19,9 @@ Pour dupliquer un motif :
 * Sélectionner l'organisation dans laquelle dupliquer le motif
 * Au besoin, modifier des configurations du motif
 
-## Puis-je modifier des motifs en masse ?
+## Modification de motifs en masse
 
-Vous pouvez modifier des par lot. Cette fonctionnalité permet de changer des configurations pour plusieurs motifs en même temps et ainsi gagner du temps.
+Vous pouvez modifier les motifs par lot. Cette fonctionnalité permet de changer des configurations pour plusieurs motifs en même temps et ainsi gagner du temps.
 
 Pour modifier des motifs en masse :
 
