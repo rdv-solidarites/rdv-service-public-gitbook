@@ -21,6 +21,7 @@ collapsed: true
 
 * [Notifications agents](fonctionnalites/notifications-agents.md)
 * [Synchronisation agenda](fonctionnalites/synchronisation-agenda.md)
+* [Prise de rendez-vous en ligne](fonctionnalites/prise-de-rdv-en-ligne.md)
 
 ## Intégration
 
