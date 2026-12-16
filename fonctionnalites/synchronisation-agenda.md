@@ -6,22 +6,22 @@ icon: arrows-rotate
 
 ### **Comment synchroniser les rendez-vous avec mon agenda ?**
 
-Cette fonctionnalité permet d'envoyer les informations des rendez-vous planifié dans un agenda extérieur à RDV Service Public. Elle répond au besoin de faire afficher les rendez-vous planifié dans un agenda du quotidien, souvent utilisé dans les administrations pour gérer leur quotidien métier en dehors des rendez-vous (réunion d'équipe etc ...)
+Cette fonctionnalité permet d’envoyer les informations des rendez-vous planifiés dans un agenda extérieur à RDV Service Public. Elle répond au besoin de faire afficher les rendez-vous planifiés dans un agenda du quotidien, souvent utilisé dans les administrations pour gérer leur quotidien métier en dehors des rendez-vous (réunion d’équipe, etc.)
 
 #### Notes générales
 
 RDV Service Public propose différents mécanismes de synchronisation. Voici quelques remarques importantes valables pour tous les mécanismes :
 
-* Pour protéger les données personnelles de vos usagers, les événements envoyés à votre logiciel de calendrier externe ne contiennent par défaut que le motif, l'adresse du rendez-vous et un lien vers les détails dans RDV Service Public. Seule la synchronisation CalDAV permet, si vous le choisissez, d'y inclure les données personnelles liées au rendez-vous ;
+* Pour protéger les données personnelles de vos usagers, les événements envoyés à votre logiciel de calendrier externe ne contiennent par défaut que le motif, l’adresse du rendez-vous et un lien vers les détails dans RDV Service Public. Seule la synchronisation CalDAV permet, si vous le choisissez, d’y inclure les données personnelles liées au rendez-vous ;
 * Nous synchronisons les créations, changements et annulations depuis RDV Service Public vers les logiciels de calendrier externes. Si vous supprimez un RDV depuis votre logiciel de calendrier externe, cela ne sera pas répercuté dans RDV Service Public et l’usager n’en sera pas averti. Avec la synchronisation CalDAV, les événements de votre agenda externe rendent en plus les créneaux correspondants indisponibles dans RDV Service Public.
 
-#### S**ynchronisation par email**
+#### **Synchronisation par e-mail**
 
-Cette synchronisation envoie un email pour chaque création, modification ou annulation de RDV.
+Cette synchronisation envoie un e-mail pour chaque création, modification ou annulation de RDV.
 
-Chaque email contient une pièce jointe au format ICS, un format largement supporté. Votre logiciel de calendrier externe reconnaîtra ces emails et mettra automatiquement à jour les évènements dans votre calendrier. Certains logiciels de calendrier demandent « d’accepter » chaque modification.
+Chaque e-mail contient une pièce jointe au format ICS, un format largement supporté. Votre logiciel de calendrier externe reconnaîtra ces e-mails et mettra automatiquement à jour les événements dans votre calendrier. Certains logiciels de calendrier demandent « d’accepter » chaque modification.
 
-Vous pouvez modifier vos préférences de notifications email dans le menu « Préférences de notifications », accessible en cliquant sur votre nom en haut à droite de l’écran.
+Vous pouvez modifier vos préférences de notifications e-mail dans le menu « Préférences de notifications », accessible en cliquant sur votre nom en haut à droite de l’écran.
 
 #### **Synchronisation Outlook (Microsoft 365)**
 
@@ -29,11 +29,11 @@ Une application Microsoft 365 permet de synchroniser vos RDV vers votre agenda O
 
 Vous trouverez plus d’informations ci-dessous : [#synchronisation-outlook-microsoft-365-1](synchronisation-agenda.md#synchronisation-outlook-microsoft-365-1 "mention")
 
-#### **Synchronisation Webcal**
+#### **Synchronisation WebCal**
 
-Webcal est un protocole largement supporté par les logiciels de calendrier.
+WebCal est un protocole largement supporté par les logiciels de calendrier.
 
-Nous vous fournissons une URL individuelle fournissant le contenu de votre agenda au format ICS. Cette URL est disponible dans le menu « Synchronisation d’agenda » (bouton « Synchronisation par lien Webcal »), accessible en cliquant sur votre nom en haut à droite de l’écran. Il suffit de copier cette URL dans votre logiciel de calendrier externe et la synchronisation se fera automatiquement.
+Nous vous fournissons une URL individuelle fournissant le contenu de votre agenda au format ICS. Cette URL est disponible dans le menu « Synchronisation d’agenda » (bouton « Synchronisation par lien WebCal »), accessible en cliquant sur votre nom en haut à droite de l’écran. Il suffit de copier cette URL dans votre logiciel de calendrier externe et la synchronisation se fera automatiquement.
 
 La synchronisation WebCal n’est pas instantanée.\
 \
@@ -41,7 +41,7 @@ La fréquence de mise à jour dépend de chaque logiciel de calendrier externe. 
 
 #### Synchronisation spécifique Outlook
 
-Il existe deux grandes versions d'Outlook :
+Il existe deux grandes versions d’Outlook :
 
 * Outlook hébergé à distance, aussi appelé Microsoft 365
 * Outlook hébergé sur place par l’administration, aussi appelé Microsoft Exchange
@@ -52,7 +52,7 @@ Nous ne fournissons pour l’instant pas de solution spécifique pour Outlook h�
 
 #### Synchronisation via webhooks
 
-Cette solution demande du développement spécifique en interne par votre DSI.
+Cette solution demande un développement spécifique en interne par votre DSI.
 
 Les webhooks sont une manière de communiquer entre deux systèmes d’information. Nous proposons d’émettre des webhooks vers le SI de votre organisation.
 
@@ -70,20 +70,20 @@ Elle permet de synchroniser les événements de votre agenda RDV Service Public 
 
 Afin d’effectuer la synchronisation avec La Suite, il est nécessaire de créer un mot de passe dédié.
 
-Il faut d'abord se rendre dans les paramètres de Messagerie, qui est l’agenda de La Suite Numérique :
+Il faut d’abord se rendre dans les paramètres de Messagerie, qui est l’agenda de La Suite numérique :
 
 ```
 Réglages → Sécurité → Mots de passe d’applications.
 ```
 
-Dans la section _« Ajouter des mots de passe »_ sélectionnez _« Client d’agenda (CalDAV) »_ puis donnez un nom de votre choix au mot de passe.
+Dans la section _« Ajouter des mots de passe »_, sélectionnez _« Client d’agenda (CalDAV) »_ puis donnez un nom de votre choix au mot de passe.
 
 <figure><img src="../.gitbook/assets/520aed14-b71a-42ac-acea-81f792b90030.png" alt=""><figcaption></figcaption></figure>
 
 Conservez le mot de passe généré.
 
 {% hint style="info" %}
-Si vous avez perdu le mot de passe généré, supprimez le dans Mots de passe existants et recréez en un nouveau.
+Si vous avez perdu le mot de passe généré, supprimez-le dans Mots de passe existants et recréez-en un nouveau.
 {% endhint %}
 
 #### Étape 2 : configuration de la synchronisation dans RDV Service Public
@@ -102,8 +102,8 @@ Puis cliquez sur « _Connecter mon agenda via CalDAV_ ».
 
 Dans le formulaire qui s’affiche, renseignez les informations suivantes :
 
-* **Nom d’utilisateur** : votre adresse email utilisée pour la connexion à votre compte de La Suite.
-* **Mot de passe** : le mot de passe généré dans l'étape 1.
+* **Nom d’utilisateur** : votre adresse e-mail utilisée pour la connexion à votre compte de La Suite.
+* **Mot de passe** : le mot de passe généré dans l’étape 1.
 * **URL de l’agenda CalDAV** : [https://messagerie.numerique.gouv.fr/dav/caldav](https://messagerie.numerique.gouv.fr/dav/caldav)
 
 Vous pourrez ensuite choisir le calendrier à synchroniser si vous en avez plusieurs.
@@ -149,7 +149,7 @@ Cette procédure doit être effectuée une seule fois pour tout un compte Micros
 
 ![Chemin à suivre pour la connexion Outlook](https://storage.gra.cloud.ovh.net/v1/AUTH_0f20d409cb2a4c9786c769e2edec0e06/padnumerique/uploads/874bafcf-66ea-4a17-b07f-23b1406d3c1b.png)
 
-**Étape 3** : L’administrateur·ice doit accepter les permissions. Il faut nécessairement cocher la case **“Consentement pour le compte de votre organisation”** pour que les agents non-administrateur·ices puissent à leur tour utiliser l’application.
+**Étape 3** : L’administrateur·ice doit accepter les permissions. Il faut nécessairement cocher la case **“Consentement pour le compte de votre organisation”** pour que les agents non-administrateur·ice puissent à leur tour utiliser l’application.
 
 <figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption><p><em>L’application Oauth est actuellement indiquée comme “non vérifiée” car le processus de validation avec Microsoft n’a pas encore été finalisé.</em></p></figcaption></figure>
 
@@ -170,8 +170,8 @@ Le code source de RDV Service Public est accessible en open source sur [GitHub (
 
 Les raisons de ce genre de problèmes dépendent du type de synchronisation avec votre calendrier externe (voir question précédente).
 
-Le mécanisme de synchronisation le plus répandu est celui utilisant les emails avec des pièces-jointes ICS. Dans ce cas, la raison la plus fréquente pour laquelle une partie des RDV ne se synchronisent pas c’est que vos préférences de notifications par mail sont trop restrictives.
+Le mécanisme de synchronisation le plus répandu est celui utilisant les e-mails avec des pièces jointes ICS. Dans ce cas, la raison la plus fréquente pour laquelle une partie des RDV ne se synchronise pas c’est que vos préférences de notifications par e-mail sont trop restrictives.
 
 <figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
-cf cette page pour apprendre à modifier ces préférences : [notifications-agents.md](notifications-agents.md "mention")
+Cf. cette page pour apprendre à modifier ces préférences : [notifications-agents.md](notifications-agents.md "mention")

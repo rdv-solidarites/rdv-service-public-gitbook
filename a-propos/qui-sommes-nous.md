@@ -27,21 +27,21 @@ layout:
 Nous sommes une équipe de 11 personnes au service du rendez-vous 🗓️
 
 * **Adrien** · _développeur_
-* **Antoine** _· développeur_
+* **Antoine** · _développeur_
 * **François** · _développeur_
-* **Kevin ·** _intrapreneur_&#x20;
+* **Kevin** · _intrapreneur_&#x20;
 * **Léa** · _chargée de déploiement_
 * **Mehdi** · _product manager_
 * **Nesserine** · _product owner_
 * **Téodora** · _product designer_
 * **Victor** · _développeur_
-* **Yasmina ·** _intrapreneur_&#x20;
+* **Yasmina** · _intrapreneur_&#x20;
 
 ***
 
 ## L’identité
 
-RDV Service Public est une solution numérique qui suit la méthode [beta.gouv.fr](http://beta.gouv.fr/), portée par la [Direction Interministérielle du Numérique](https://www.numerique.gouv.fr/dinum/) et l’[Agence Nationale de la Cohésion des Territoires](https://agence-cohesion-territoires.gouv.fr/). D’autres partenaires financent et utilisent la solution dans la logique du commun numérique !
+RDV Service Public est une solution numérique qui suit la méthode [beta.gouv.fr](http://beta.gouv.fr/), portée par la [direction interministérielle du Numérique](https://www.numerique.gouv.fr/dinum/) et l’[Agence nationale de la cohésion des territoires](https://agence-cohesion-territoires.gouv.fr/). D’autres partenaires financent et utilisent la solution dans la logique du commun numérique !
 
 #### Notre vision
 
@@ -63,7 +63,7 @@ Avec l’accompagnement de la DINUM puis de l’ANCT, 13 départements ont form�
 
 #### ➜ En 2023
 
-Consciente du potentiel de la solution numérique au sein des d’autres catégories d’administration, l’équipe teste la solution auprès de structures variées pour valider l’intérêt d’une solution générique.
+Consciente du potentiel de la solution numérique au sein d’autres catégories d’administration, l’équipe teste la solution auprès de structures variées pour valider l’intérêt d’une solution générique.
 
 #### ➜ En 2024
 
@@ -73,7 +73,7 @@ L’équipe assume l’intention de la généricité et s’engage dans une road
 
 ## Les problèmes à résoudre
 
-Le rendez-vous est omniprésent dans la fonction publique — _tant au sein des collectivités territoriales, des services de l’État que des opérateurs_ — pour permettre un temps d’échanges entre un agent et un usager. C’est une tâche basique mais qui engendre de nombreux problèmes métiers et techniques dans le quotidien des agents.
+Le rendez-vous est omniprésent dans la fonction publique — _tant au sein des collectivités territoriales, des services de l’État que des opérateurs_ — pour permettre un temps d’échange entre un agent et un usager. C’est une tâche basique mais qui engendre de nombreux problèmes métiers et techniques dans le quotidien des agents.
 
 #### <mark style="color:red;">Gestion administrative chronophage</mark>
 
@@ -91,7 +91,7 @@ Le rendez-vous est omniprésent dans la fonction publique — _tant au sein des 
 
 Pour répondre aux enjeux des administrations, notre plateforme propose une solution intégrée qui rationalise les processus — _de la gestion centralisée des agendas à la prise de rendez-vous en ligne_ — simplifiant les interactions entre les différents services et améliore la relation entre les agents et les usagers.
 
-<mark style="color:green;">**Centralisez les information**</mark>
+<mark style="color:green;">**Centralisez les informations**</mark>
 
 <mark style="color:green;">**Éviter les rendez-vous non honorés**</mark>
 

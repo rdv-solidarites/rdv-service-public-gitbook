@@ -6,35 +6,35 @@ icon: calendar
 
 Tous les agents de la solution peuvent utiliser les fonctionnalités de gestion et de prise de rendez-vous. Cette page est donc à destination de tous les utilisateurs RDV Service Public !
 
-Vous trouverez ici une aide et des explications sur les fonctionnalités de la solution. Vous pouvez consultez le **guide** ou les **questions fréquentes**.
+Vous trouverez ici une aide et des explications sur les fonctionnalités de la solution. Vous pouvez consulter le **guide** ou les **questions fréquentes**.
 
 <table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><mark style="color:blue;"><strong>Tutoriel ↗</strong></mark></h4></td><td>Un tutoriel pas à pas pour comprendre les fonctionnalités essentielles</td><td><a href="../.gitbook/assets/Capture d’écran 2025-10-16 à 09.29.44.png">Capture d’écran 2025-10-16 à 09.29.44.png</a></td><td><a href="https://www.canva.com/design/DAG12n5tsJk/4DdLZlT4eyfrV6nUboI5mQ/view?utm_content=DAG12n5tsJk&#x26;utm_campaign=designshare&#x26;utm_medium=link2&#x26;utm_source=uniquelinks&#x26;utlId=ha4d852eef7">https://www.canva.com/design/DAG12n5tsJk/4DdLZlT4eyfrV6nUboI5mQ/view?utm_content=DAG12n5tsJk&#x26;utm_campaign=designshare&#x26;utm_medium=link2&#x26;utm_source=uniquelinks&#x26;utlId=ha4d852eef7</a></td></tr></tbody></table>
 
 <details>
 
-<summary><strong>À quoi servent les plages d'ouvertures ?</strong></summary>
+<summary><strong>À quoi servent les plages d’ouvertures ?</strong></summary>
 
-Les plages d'ouverture vous permettent de définir vos disponibilités.
+Les plages d’ouverture vous permettent de définir vos disponibilités.
 
 \
-Ces plages d'ouverture permettent aux autres agents de votre organisation de prendre des rendez-vous pour les usagers sur vos disponibilités via le bouton _**Trouver un RDV**_. Si votre organisation publie ses disponibilités en ligne, ces créneaux seront également visibles pour les usagers.
+Ces plages d’ouverture permettent aux autres agents de votre organisation de prendre des rendez-vous pour les usagers sur vos disponibilités via le bouton _**Trouver un RDV**_. Si votre organisation publie ses disponibilités en ligne, ces créneaux seront également visibles pour les usagers.
 
 {% hint style="success" %}
-Chaque plage d'ouverture doit être associée à un ou plusieurs motifs de rendez-vous préalablement créés par les <mark style="color:blue;">**Agents Admin**</mark> liés à votre service.
+Chaque plage d’ouverture doit être associée à un ou plusieurs motifs de rendez-vous préalablement créés par les <mark style="color:blue;">**Agents Admin**</mark> liés à votre service.
 {% endhint %}
 
 Vous pouvez créer :
 
-* **Des plages d'ouverture permanentes** : en configurant une répétition sur plusieurs jours de la semaine. Si aucune date de fin n'est précisée, la plage sera répétée de manière illimitée.
-* **Des plages d'ouverture exceptionnelles** : en créant des disponibilités ponctuelles, sans répétition.
+* **Des plages d’ouverture permanentes** : en configurant une répétition sur plusieurs jours de la semaine. Si aucune date de fin n’est précisée, la plage sera répétée de manière illimitée.
+* **Des plages d’ouverture exceptionnelles** : en créant des disponibilités ponctuelles, sans répétition.
 
 </details>
 
 <details>
 
-<summary><strong>Comment gérer mon agenda en cas d'une indisponiblité ponctuelle ?</strong></summary>
+<summary><strong>Comment gérer mon agenda en cas d’une indisponibilité ponctuelle ?</strong></summary>
 
-Les indisponibilités vous permettent de fermer vos permanences de manière ponctuelle, par exemple en cas de congés, de formation ou d'absence exceptionnelle.
+Les indisponibilités vous permettent de fermer vos permanences de manière ponctuelle, par exemple en cas de congés, de formation ou d’absence exceptionnelle.
 
 Les créneaux marqués comme indisponibles ne seront plus accessibles à la réservation pour les autres agents de votre organisation ni pour les usagers.
 
@@ -45,7 +45,7 @@ Vous avez également la possibilité de programmer des indisponibilités récurr
 {% endhint %}
 
 {% hint style="success" %}
-**Les jours fériés du calendrier français sont automatiquement paramétrés comme indisponibles dans la solution. Vous n'avez donc pas besoin de les ajouter manuellement.**
+**Les jours fériés du calendrier français sont automatiquement paramétrés comme indisponibles dans la solution. Vous n’avez donc pas besoin de les ajouter manuellement.**
 {% endhint %}
 
 </details>
@@ -56,15 +56,15 @@ Vous avez également la possibilité de programmer des indisponibilités récurr
 
 Vous pouvez configurer vos préférences de notification en cliquant sur votre nom en haut à droite, puis sur _**Préférences de notifications**_.
 
-Depuis ce menu, vous pouvez configurer vos préférences de notiffication. Plusieurs options s'offrent à vous. Vous pouvez recevoir des notifications par email lorsqu’un rendez-vous est ajouté, modifié ou annulé dans un agenda. Elle répond au besoin des agents souhaitant être alertés en cas de changement dans leur planning.
+Depuis ce menu, vous pouvez configurer vos préférences de notification. Plusieurs options s’offrent à vous. Vous pouvez recevoir des notifications par e-mail lorsqu’un rendez-vous est ajouté, modifié ou annulé dans un agenda. Elle répond au besoin des agents souhaitant être alertés en cas de changement dans leur planning.
 
-Chaque email contient une pièce jointe au format `.ics`, compatible avec la plupart des logiciels de calendrier. Votre calendrier externe reconnaîtra automatiquement ces mises à jour, bien que certains logiciels demandent une validation manuelle des modifications.
+Chaque e-mail contient une pièce jointe au format `.ics`, compatible avec la plupart des logiciels de calendrier. Votre calendrier externe reconnaîtra automatiquement ces mises à jour, bien que certains logiciels demandent une validation manuelle des modifications.
 
 </details>
 
 <details>
 
-<summary><strong>Comment retrouver l'historique de rendez-vous d'un usager ?</strong></summary>
+<summary><strong>Comment retrouver l’historique de rendez-vous d’un usager ?</strong></summary>
 
 Le menu _Usagers_ vous permet de rechercher, par nom, les usagers ayant eu ou ayant un rendez-vous à venir au sein de votre service.
 
@@ -86,7 +86,7 @@ En tant qu’agent, vous pouvez exporter les rendez-vous :
 * associés à votre service.
 * auxquels vous êtes personnellement assigné.
 
-Ces exports sont possibles depuis le menu _**Liste des RDV**_. La liste des rendez-vous peut être filtrée selon plusieurs critères : agent, motif, période ... Une fois le filtre appliqué, vous pouvez exporter la liste au format `.xls`.
+Ces exports sont possibles depuis le menu _**Liste des RDV**_. La liste des rendez-vous peut être filtrée selon plusieurs critères : agent, motif, période… Une fois le filtre appliqué, vous pouvez exporter la liste au format `.xls`.
 
 Les fichiers générés sont accessibles dans le menu _**Vos exports**_, en cliquant sur votre nom en haut à droite.<br>
 
@@ -94,7 +94,7 @@ Les fichiers générés sont accessibles dans le menu _**Vos exports**_, en cliq
 
 <details>
 
-<summary><strong>Comment les usagers prennent-il rendez-vous ?</strong></summary>
+<summary><strong>Comment les usagers prennent-ils rendez-vous ?</strong></summary>
 
 Les usagers peuvent prendre rendez-vous en ligne si cette option est activée et que vous avez partagé votre lien de réservation. Ce lien peut être diffusé sur votre site web ou tout autre support.
 
@@ -106,8 +106,8 @@ Une fois sur la plateforme, ils pourront :
 
 Deux options d’identification :
 
-1. **FranceConnect** : les informations de contact sont récupérées automatiquement. C'est le parcours le plus rapide et sécurisé.
-2. **Code de connexion par email** : si l’usager ne passe pas par FranceConnect, il renseigne son prénom, son nom et son adresse email. Il reçoit alors un code de connexion par email, qu’il saisit pour finaliser son rendez-vous.
+1. **FranceConnect** : les informations de contact sont récupérées automatiquement. C’est le parcours le plus rapide et sécurisé.
+2. **Code de connexion par e-mail** : si l’usager ne passe pas par FranceConnect, il renseigne son prénom, son nom et son adresse e-mail. Il reçoit alors un code de connexion par e-mail, qu’il saisit pour finaliser son rendez-vous.
 
 Si votre organisation ouvre la prise de rendez-vous aux professionnels, ceux-ci peuvent également s’identifier avec **ProConnect**.
 
@@ -117,17 +117,17 @@ Si votre organisation ouvre la prise de rendez-vous aux professionnels, ceux-ci 
 
 <summary><strong>Qui peut voir et modifier mon agenda ?</strong></summary>
 
-Par défaut, seuls les agents de votre service et de votre organisation peuvent consulter et planifier des rendez-vous dans votre agenda. Un agent admin pourra quant à lui visualiser et modifier tous les agendas de tous les services d'une organisation.
+Par défaut, seuls les agents de votre service et de votre organisation peuvent consulter et planifier des rendez-vous dans votre agenda. Un agent admin pourra quant à lui visualiser et modifier tous les agendas de tous les services d’une organisation.
 
 {% hint style="success" %}
-**Si vous devez partager votre agenda avec un agent d'un autre service, un agent admin devra lui donner accès à votre service.**
+**Si vous devez partager votre agenda avec un agent d’un autre service, un agent admin devra lui donner accès à votre service.**
 {% endhint %}
 
 </details>
 
 <details>
 
-<summary><strong>Comment trouver une disponibilité auprès d'un agent ?</strong></summary>
+<summary><strong>Comment trouver une disponibilité auprès d’un agent ?</strong></summary>
 
 Le bouton _**Trouver un rendez-vous**_ permet de rechercher rapidement des disponibilités dans votre organisation ou service, évitant ainsi une consultation manuelle des agendas.
 
@@ -160,9 +160,9 @@ Les doublons peuvent apparaître lorsque :
 
 Pour fusionner des fiches usagers :
 
-* Accéder au menu _**Usagers**_.
+* Accédez au menu _**Usagers**_.
 * Cliquer sur _**Fusionner deux usagers**_.
-* Entrer le nom de l’usager en double dans chaque colonne.
+* Entrez le nom de l’usager en double dans chaque colonne.
 * Comparez les fiches : **Différences en orange**, **similitudes en vert**.
 * Sélectionnez les informations à conserver.
 * Validez pour créer une **fiche unique fusionnée**.

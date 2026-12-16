@@ -10,15 +10,15 @@ icon: message-question
 
 <summary><strong>Comment recevoir des notifications d’alertes de rendez-vous ?</strong></summary>
 
-Vous trouverez toutes les informations pour configurer vos préférences de notification ici : [#notifications-email-de-rendez-vous](../fonctionnalites/notifications-agents.md#notifications-email-de-rendez-vous "mention")
+Vous trouverez toutes les informations pour configurer vos préférences de notification ici : [#notifications-e-mail-de-rendez-vous](../fonctionnalites/notifications-agents.md#notifications-e-mail-de-rendez-vous "mention")
 
 </details>
 
 <details>
 
-<summary><strong>Je ne reçois pas les emails de RDV·SP. Comment y remédier ?</strong></summary>
+<summary><strong>Je ne reçois pas les e-mails de RDV·SP. Comment y remédier ?</strong></summary>
 
-Plusieurs sources de problèmes peuvent expliquer que vous ne receviez pas nos mails. Vous trouverez un accompagnement détaillé ici : [#problemes-de-reception-des-emails-envoyes-par-rdv-service-public](../fonctionnalites/notifications-agents.md#problemes-de-reception-des-emails-envoyes-par-rdv-service-public "mention")
+Plusieurs sources de problèmes peuvent expliquer que vous ne receviez pas nos mails. Vous trouverez un accompagnement détaillé ici : [#problemes-de-reception-des-e-mails-envoyes-par-rdv-service-public](../fonctionnalites/notifications-agents.md#problemes-de-reception-des-e-mails-envoyes-par-rdv-service-public "mention")
 
 </details>
 
@@ -52,7 +52,7 @@ Vous trouverez des informations sur les différents modes de synchronisation ici
 
 <summary><strong>Pourquoi certains RDV ne sont pas synchronisés dans mon calendrier externe ?</strong></summary>
 
-Vous trouverez des pistes ici [#pourquoi-certains-rdv-ne-sont-pas-synchronises-dans-mon-calendrier-externe](../fonctionnalites/synchronisation-agenda.md#pourquoi-certains-rdv-ne-sont-pas-synchronises-dans-mon-calendrier-externe "mention")
+Vous trouverez des pistes ici : [#pourquoi-certains-rdv-ne-sont-pas-synchronises-dans-mon-calendrier-externe](../fonctionnalites/synchronisation-agenda.md#pourquoi-certains-rdv-ne-sont-pas-synchronises-dans-mon-calendrier-externe "mention")
 
 </details>
 
@@ -68,17 +68,17 @@ Retrouvez la procédure complète pour activer la prise de rendez-vous en ligne 
 
 <details>
 
-<summary><strong>Est-il possible d'ajouter un formulaire dans le parcours en ligne ?</strong></summary>
+<summary><strong>Est-il possible d’ajouter un formulaire dans le parcours en ligne ?</strong></summary>
 
-Non ce n'est pas possible, plus de détails ici : [#ajout-dun-formulaire-dans-le-parcours-en-ligne](../fonctionnalites/prise-de-rdv-en-ligne.md#ajout-dun-formulaire-dans-le-parcours-en-ligne "mention")
+Non, ce n’est pas possible, plus de détails ici : [#ajout-dun-formulaire-dans-le-parcours-en-ligne](../fonctionnalites/prise-de-rdv-en-ligne.md#ajout-dun-formulaire-dans-le-parcours-en-ligne "mention")
 
 </details>
 
 <details>
 
-<summary><strong>Puis-je utiliser une solution d'intégration type iFrame sur mon site internet ?</strong></summary>
+<summary><strong>Puis-je utiliser une solution d’intégration type iFrame sur mon site internet ?</strong></summary>
 
-Non, ce n'est pas possible, plus de détails ici : [#integration-de-type-iframe-sur-un-site-internet](../fonctionnalites/prise-de-rdv-en-ligne.md#integration-de-type-iframe-sur-un-site-internet "mention")
+Non, ce n’est pas possible, plus de détails ici : [#integration-de-type-iframe-sur-un-site-internet](../fonctionnalites/prise-de-rdv-en-ligne.md#integration-de-type-iframe-sur-un-site-internet "mention")
 
 </details>
 
@@ -92,13 +92,13 @@ Vous trouverez le détail du parcours usager en ligne ici : [#prise-de-rendez-vo
 
 <details>
 
-<summary><strong>Comment rendre accessible mes disponiblités à des partenaires ?</strong></summary>
+<summary><strong>Comment rendre accessible mes disponibilités à des partenaires ?</strong></summary>
 
 Vous trouverez la procédure pour ouvrir vos disponibilités à des partenaires ici : [#rendre-ses-disponibilites-accessibles-a-des-partenaires](../fonctionnalites/prise-de-rdv-en-ligne.md#rendre-ses-disponibilites-accessibles-a-des-partenaires "mention")
 
 </details>
 
-<h2 align="center">Les notification usagers</h2>
+<h2 align="center">Les notifications usagers</h2>
 
 <details>
 
@@ -110,9 +110,9 @@ Non, le modèle SMS n’est pas modifiable. Plus de détails ici : [#modificatio
 
 <details>
 
-<summary><strong>Quand sont envoyées les notifications SMS et email des usagers ?</strong></summary>
+<summary><strong>Quand sont envoyées les notifications SMS et e-mail des usagers ?</strong></summary>
 
-Vous trouverez le détail des envois de notifications usagers ici : [#envoi-des-notifications-sms-et-email-aux-usagers](../fonctionnalites/notifications-usagers.md#envoi-des-notifications-sms-et-email-aux-usagers "mention")
+Vous trouverez le détail des envois de notifications usagers ici : [#envoi-des-notifications-sms-et-e-mail-aux-usagers](../fonctionnalites/notifications-usagers.md#envoi-des-notifications-sms-et-e-mail-aux-usagers "mention")
 
 </details>
 
@@ -126,7 +126,7 @@ Vous trouverez la procédure pour ajouter des instructions ici : [#ajout-dinstru
 
 <details>
 
-<summary><strong>Qu’est-ce que peut faire un usager depuis ces notification SMS ?</strong></summary>
+<summary><strong>Qu’est-ce que peut faire un usager depuis ces notifications SMS ?</strong></summary>
 
 Vous trouverez les actions possibles depuis le SMS ici : [#actions-possibles-depuis-le-sms-de-lusager](../fonctionnalites/notifications-usagers.md#actions-possibles-depuis-le-sms-de-lusager "mention")
 
@@ -184,7 +184,7 @@ Vous trouverez la procédure pour exporter une liste de rendez-vous ici : [#expo
 
 <details>
 
-<summary><strong>Comment trouver une disponiblités dans d’autres organisations ?</strong></summary>
+<summary><strong>Comment trouver une disponibilité dans d’autres organisations ?</strong></summary>
 
 Vous trouverez la procédure pour trouver une disponibilité dans d’autres organisations ici : [#recherche-dune-disponibilite-dans-dautres-organisations](../fonctionnalites/agendas.md#recherche-dune-disponibilite-dans-dautres-organisations "mention")
 
@@ -222,7 +222,7 @@ Vous trouverez la procédure pour gérer un doublon de fiche usager ici : [#fusi
 
 <summary><strong>Puis-je associer un agent à plusieurs organisations ?</strong></summary>
 
-Oui, c'est possible, plus de détails ici : [#association-dun-agent-a-plusieurs-organisations](../fonctionnalites/agents.md#association-dun-agent-a-plusieurs-organisations "mention")
+Oui, c’est possible, plus de détails ici : [#association-dun-agent-a-plusieurs-organisations](../fonctionnalites/agents.md#association-dun-agent-a-plusieurs-organisations "mention")
 
 </details>
 
@@ -236,7 +236,7 @@ Vous trouverez le détail des droits d’accès des agents ici : [#droits-dacces
 
 <details>
 
-<summary><strong>Comment inviter des agents dans mon organisations ?</strong></summary>
+<summary><strong>Comment inviter des agents dans mon organisation ?</strong></summary>
 
 Vous trouverez la procédure pour inviter un agent ici : [#invitation-dun-agent-dans-une-organisation](../fonctionnalites/agents.md#invitation-dun-agent-dans-une-organisation "mention")
 
@@ -244,7 +244,7 @@ Vous trouverez la procédure pour inviter un agent ici : [#invitation-dun-agent-
 
 <details>
 
-<summary><strong>Comment modifier le services d’un agent ?</strong></summary>
+<summary><strong>Comment modifier le service d’un agent ?</strong></summary>
 
 Vous trouverez la procédure pour modifier le service d’un agent ici : [#modification-du-service-dun-agent](../fonctionnalites/agents.md#modification-du-service-dun-agent "mention")
 
@@ -262,7 +262,7 @@ Vous trouverez la procédure pour supprimer un agent ici : [#suppression-dun-age
 
 <details>
 
-<summary><strong>À</strong> <strong>quoi servent les motifs ?</strong></summary>
+<summary><strong>À quoi servent les motifs ?</strong></summary>
 
 Le motif est la raison du rendez-vous. Plus de détails ici : [#role-des-motifs](../fonctionnalites/motifs.md#role-des-motifs "mention")
 
@@ -314,7 +314,7 @@ Les organisations permettent de gérer plusieurs sites de rendez-vous au sein de
 
 <details>
 
-<summary><strong>À quoi servent les options de configuration d'une organisation ?</strong></summary>
+<summary><strong>À quoi servent les options de configuration d’une organisation ?</strong></summary>
 
 Vous trouverez la réponse à cette question ici : [#options-de-configuration-dune-organisation](../fonctionnalites/organisations.md#options-de-configuration-dune-organisation "mention")
 

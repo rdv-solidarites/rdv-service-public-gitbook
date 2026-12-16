@@ -6,7 +6,7 @@ icon: calendar-days
 
 ## Visibilité et droits de modification de l’agenda
 
-Par défaut, seuls les agents de votre service et de votre organisation peuvent consulter et planifier des rendez-vous dans votre agenda. De plus, les agents d’accueils (anciennement agents affectés au service secrétariat) de votre organisation ont un accès étendu : ils peuvent voir, modifier et planifier des rendez-vous de tous les agendas.
+Par défaut, seuls les agents de votre service et de votre organisation peuvent consulter et planifier des rendez-vous dans votre agenda. De plus, les agents d’accueil (anciennement agents affectés au service secrétariat) de votre organisation ont un accès étendu : ils peuvent voir, modifier et planifier des rendez-vous de tous les agendas.
 
 ## Utilisation des plages d’ouverture
 
@@ -15,11 +15,11 @@ Les plages d’ouverture permettent de définir les disponibilités d’un agent
 Pour créer une plage d’ouverture :
 
 * Accédez au menu _**Plages d’ouverture**_ dans l’onglet _**Planning**_
-* Cliquer sur _**Créer une plage d’ouverture**_
+* Cliquez sur _**Créer une plage d’ouverture**_
 
 Lors de la création, sélectionnez un ou plusieurs motifs pour indiquer les types de rendez-vous possibles. Cette option est particulièrement utile si certains motifs nécessitent du matériel spécifique.
 
-Si un motif est ouvert à la réservation en ligne, la plage d’ouverture sera accessible aux réservations en ligne depuis votre url de prise de rendez-vous en ligne.
+Si un motif est ouvert à la réservation en ligne, la plage d’ouverture sera accessible aux réservations en ligne depuis votre URL de prise de rendez-vous en ligne.
 
 Vous pouvez créer une plage exceptionnelle (pour un jour unique) ou récurrente (tous les jours de la semaine). Pour une répétition, indiquez d’abord les horaires, puis cochez l’option _**Répéter**_.
 
@@ -27,20 +27,20 @@ Les plages d’ouverture de plus d’un an sont automatiquement supprimées.
 
 ## Gestion d’une indisponibilité ponctuelle
 
-Les indisponibilités permettent de signaler vos absences ponctuelles ou régulières à vos collègues et aux usagers. Cette fonctionnalité évite de modifier les plages d'ouvertures en cas d'indisponiblité ponctuelle des agents. Si une indisponibilité couvre la période d'une plage d'ouverture, les disponibilités de cette période seront supprimées.
+Les indisponibilités permettent de signaler vos absences ponctuelles ou régulières à vos collègues et aux usagers. Cette fonctionnalité évite de modifier les plages d’ouverture en cas d’indisponibilité ponctuelle des agents. Si une indisponibilité couvre la période d’une plage d’ouverture, les disponibilités de cette période seront supprimées.
 
 Pour créer une indisponibilité :
 
-* Accédez au menu _**planning**_
-* Sélectionnez _**indisponibilité**_
-* Cliquez sur _**créer une indisponibilité**_
+* Accédez au menu _**Planning**_
+* Sélectionnez _**Indisponibilité**_
+* Cliquez sur _**Créer une indisponibilité**_
 * Renseignez les informations demandées
 
-Vous pouvez configurer des absences ponctuelles ou récurrentes en utilisant l'option _**répéter**_.
+Vous pouvez configurer des absences ponctuelles ou récurrentes en utilisant l’option _**répéter**_.
 
 Les indisponibilités apparaissent en gris sur votre agenda et ceux de vos collègues.
 
-Pour une indisponibilité récurrente, il n'est pas possible de supprimer une seule occurrence. Vous devrez supprimer l'indisponibilité récurrente entière et en créer une nouvelle excluant l'occurrence non désirée.
+Pour une indisponibilité récurrente, il n’est pas possible de supprimer une seule occurrence. Vous devrez supprimer l’indisponibilité récurrente entière et en créer une nouvelle excluant l’occurrence non désirée.
 
 ## Recherche d’une disponibilité dans son organisation
 
@@ -83,16 +83,16 @@ Le **statut d’agent administrateur** permet d’extraire les statistiques de v
 ### Pour exporter les données :
 
 * Accédez au menu _**Liste des RDV**_.
-* Compléter les différents champ pour affiner les critères de votre export
-* Cliquer sur _**rafraichir la liste**_
+* Complétez les différents champs pour affiner les critères de votre export
+* Cliquez sur _**Rafraîchir la liste**_
 * Cliquez sur _**Exporter**_ après avoir renseigné vos critères.
 * Retrouvez vos exports dans la page _**Vos exports**_, accessible en cliquant sur votre nom en haut à droite.
 
-**L’extraction se fait par organisation. Si vous en gérez plusieurs, vous devez effectuer une exportation pour chacune.**
+**L’extraction se fait par organisation. Si vous en gérez plusieurs, vous devez effectuer un export pour chacune.**
 
 ## Recherche d’une disponibilité dans d’autres organisations
 
-Vous pouvez permettre aux agents de planifier des rendez-vous dans d'autres organisations si vous disposez de plusieurs organisations. Ce parcours est possible par la fonctionnalité _**prescripteur**_**.**
+Vous pouvez permettre aux agents de planifier des rendez-vous dans d’autres organisations si vous disposez de plusieurs organisations. Ce parcours est possible par la fonctionnalité _**prescripteur**_.
 
 Elle permet aux agents de partager leurs disponibilités et de planifier des rendez-vous dans **toutes les organisations** de leur espace.
 
@@ -104,6 +104,6 @@ Pour l’utiliser :
 
 Si des motifs ouverts aux prescripteurs ont été configurés, vous pouvez accéder aux disponibilités d’autres organisations via _**Trouver un rendez-vous**_ :
 
-* Cliquer sur _**Élargir votre recherche**_.
+* Cliquez sur _**Élargir votre recherche**_.
 * Sélectionner les informations du rendez-vous (motif, lieu, créneau, usagers).
-* Cliquer sur **C**_**onfirmer le RDV**_ pour finaliser le rendez-vous.
+* Cliquez sur _**Confirmer le RDV**_ pour finaliser le rendez-vous.

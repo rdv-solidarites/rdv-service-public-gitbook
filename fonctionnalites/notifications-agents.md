@@ -4,25 +4,25 @@ icon: envelope-dot
 
 # Notifications agents
 
-### **Notifications email de rendez-vous**
+### **Notifications e-mail de rendez-vous**
 
-RDV Service Public permet de recevoir des notifications par email lorsqu’un rendez-vous est ajouté, modifié ou annulé dans un agenda. Cela permet aux agents qui le souhaitent d'être alertés en cas de changement dans leur planning.
+RDV Service Public permet de recevoir des notifications par e-mail lorsqu’un rendez-vous est ajouté, modifié ou annulé dans un agenda. Cela permet aux agents qui le souhaitent d’être alertés en cas de changement dans leur planning.
 
 Vous pouvez personnaliser vos préférences de notification dans le menu _**Préférences de notifications**_, accessible en cliquant sur votre nom en haut à droite de l’écran.
 
 <figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-Chaque email contient une pièce jointe au format **ICS**, compatible avec la plupart des logiciels de calendrier. Votre calendrier externe reconnaîtra automatiquement ces mises à jour, bien que certains logiciels demandent une validation manuelle des modifications.
+Chaque e-mail contient une pièce jointe au format **ICS**, compatible avec la plupart des logiciels de calendrier. Votre calendrier externe reconnaîtra automatiquement ces mises à jour, bien que certains logiciels demandent une validation manuelle des modifications.
 
-### **Problèmes de réception des emails envoyés par RDV Service Public**
+### **Problèmes de réception des e-mails envoyés par RDV Service Public**
 
-#### Votre client mail classe nos emails en spam
+#### Votre client mail classe nos e-mails en spam
 
-Les emails provenant de l’adresse RDV Service Public peuvent être classifiés à tort comme du spam par votre client mail (Outlook, Thunderbird, etc).
+Les e-mails provenant de l’adresse RDV Service Public peuvent être classifiés à tort comme du spam par votre client mail (Outlook, Thunderbird, etc.)
 
-**Solution** : Dans votre boîte e-mail, vérifiez les dossiers « spam » ou « indésirables ». En complément, vous pouvez signaler l’adresse RDV Service Public comme n’étant pas un spam. De cette façon, vous recevrez les e-mails RDV Services Publics directement
+**Solution** : Dans votre boîte e-mail, vérifiez les dossiers « spam » ou « indésirables ». En complément, vous pouvez signaler l’adresse RDV Service Public comme n’étant pas un spam. De cette façon, vous recevrez les e-mails de RDV Service Public directement.
 
-#### Un autre logiciel de filtrage d’email classe nos emails en spam
+#### Un autre logiciel de filtrage d’e-mail classe nos e-mails en spam
 
 Le domaine RDV Service Public peut être bloqué par un outil de protection des e-mails, tel que **MailinBlack**.
 
@@ -33,17 +33,17 @@ Le domaine RDV Service Public peut être bloqué par un outil de protection des 
 * Cliquez sur l’icône de droite et autorisez les adresses du domaine @rdv-solidarites.fr / @rdv-service-public.fr / @rdv-aide-numerique.fr
 * Confirmez en validant le message "Autoriser les messages de ces domaines".
 
-Cette autorisation est appliquée à titre individuel et vos collègues auront potentiellement le même problème. Vous pouvez suggérer au responsable technique de votre administration de consulter la section « Les emails de RDV Service Public ne sont pas reçus par les agents » ci-dessous pour corriger ce problème pour tout le monde.
+Cette autorisation est appliquée à titre individuel et vos collègues auront potentiellement le même problème. Vous pouvez suggérer au responsable technique de votre administration de consulter la section « Les e-mails de RDV Service Public ne sont pas reçus par les agents » ci-dessous pour corriger ce problème pour tout le monde.
 
-#### Un problème temporaire sur les serveurs de RDV Service Public empêche l’envoi des emails
+#### Un problème temporaire sur les serveurs de RDV Service Public empêche l’envoi des e-mails
 
 Il arrive que les serveurs de RDV Service Public rencontrent des ralentissements ou soient temporairement inaccessibles.
 
-**Solution** : Vous pouvez suivre en temps réel l'évolution du dysfonctionnement sur notre [page de statut](https://rdv-service-public.instatus.com).
+**Solution** : Vous pouvez suivre en temps réel l’évolution du dysfonctionnement sur notre [page de statut](https://rdv-service-public.instatus.com).
 
-#### Un problème temporaire sur les serveurs de votre système informatique (SI) empêche la réception des emails
+#### Un problème temporaire sur les serveurs de votre système informatique (SI) empêche la réception des e-mails
 
-Il peut arriver que le système d’information ou le réseau interne sur lequel vous naviguez rencontre des ralentissements ou soit inacessible temporairement.
+Il peut arriver que le système d’information ou le réseau interne sur lequel vous naviguez rencontre des ralentissements ou soit inaccessible temporairement.
 
 **Solution** :
 
@@ -61,24 +61,24 @@ Votre adresse e-mail peut être bloquée par notre fournisseur d’envoi.
 Cette situation peut se produire dans deux cas :
 
 * vous avez cliqué sur les liens de nos e-mails qui vous permettent de vous désabonner
-* le serveur mail de votre SI a refusé la réception des emails envoyés par RDV Service Public car il les considérant comme du spam. Cela se produit suite à une classification manuelle d’un de nos mails comme du spam par un agent au sein de votre SI, ou par une classification automatique.
+* le serveur mail de votre SI a refusé la réception des e-mails envoyés par RDV Service Public car il les considère comme du spam. Cela se produit suite à une classification manuelle d’un de nos mails comme du spam par un agent au sein de votre SI, ou par une classification automatique.
 
 **Solution** : Envoyez-nous un e-mail à [support@rdv-service-public.fr](mailto:support@rdv-service-public.fr)
 
-Si vous vous retrouvez dans cette situation, il est probable que plusieurs de vos collègues soient dans la même situation. Vous pouvez suggérer aux responsables techniques de votre SI de consulter le sinformations ci-dessous pour corriger le problème durablement et à l’échelle de tout votre service :
+Si vous vous retrouvez dans cette situation, il est probable que plusieurs de vos collègues soient dans la même situation. Vous pouvez suggérer aux responsables techniques de votre SI de consulter les informations ci-dessous pour corriger le problème durablement et à l’échelle de tout votre service :
 
-#### Les emails de RDV Service Public ne sont pas reçus par les agents
+#### Les e-mails de RDV Service Public ne sont pas reçus par les agents
 
-Si un des agents de votre service rencontre ce genre de problèmes de réception d’emails, il est probable que d’autres le rencontrent à leur tour. En tant que responsable technique vous avez la possibilité de configurer le SI pour corriger ces problèmes pour tous les agents.
+Si un des agents de votre service rencontre ce genre de problèmes de réception d’e-mails, il est probable que d’autres le rencontrent à leur tour. En tant que responsable technique vous avez la possibilité de configurer le SI pour corriger ces problèmes pour tous les agents.
 
-Le but est de faire en sorte que les serveurs mails du SI ne refusent jamais les emails envoyés par RDV Service Public. L’idée est de mettre dans des listes d’acceptations tous les emails émis par RDV Service Public (on parle aussi de _whitelists_).
+Le but est de faire en sorte que les serveurs mail du SI ne refusent jamais les e-mails envoyés par RDV Service Public. L’idée est de mettre dans des listes d’acceptations tous les e-mails émis par RDV Service Public (on parle aussi de _whitelist_).
 
 Il faut le cas échéant faire cette configuration à deux niveaux :
 
 * le système de détection de spam natif du serveur mail de votre SI
-* le(s) logiciel(s) de filtrage d’email branchés sur votre serveur comme MailInBlack
+* le(s) logiciel(s) de filtrage d’e-mail branchés sur votre serveur comme MailInBlack
 
-Le plus robuste est d’ajouter dans les listes d’acceptations l’adresse IP suivante, nous envoyons tous nos emails depuis cette adresse :
+Le plus robuste est d’ajouter dans les listes d’acceptations l’adresse IP suivante, nous envoyons tous nos e-mails depuis cette adresse :
 
 ```
 212.146.241.127

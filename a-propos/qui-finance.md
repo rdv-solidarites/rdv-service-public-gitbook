@@ -6,10 +6,10 @@ icon: sack-dollar
 
 ## **Le modèle financier**
 
-RDV Service Public est une solution numérique portée et financée par la [Direction Interministérielle du Numérique](https://www.numerique.gouv.fr/dinum/)(DINUM) et l'[Agence Nationale de la Cohésion des Territoires](https://agence-cohesion-territoires.gouv.fr/) (ANCT). Ces deux administrations sont les principaux sponsors de la solution. Elles apportent à la fois le financement et une vision stratégique : la **DINUM** pour le volet État et l'**ANCT** pour le volet collectivités territoriales. Notre solution présente 2 catégorie de dépenses :
+RDV Service Public est une solution numérique portée et financée par la [Direction Interministérielle du Numérique](https://www.numerique.gouv.fr/dinum/) (DINUM) et l’[Agence nationale de la cohésion des territoires](https://agence-cohesion-territoires.gouv.fr/) (ANCT). Ces deux administrations sont les principaux sponsors de la solution. Elles apportent à la fois le financement et une vision stratégique : la **DINUM** pour le volet État et l’**ANCT** pour le volet collectivités territoriales. Notre solution présente 2 catégories de dépenses :
 
-* Des dépenses d'**investissement** (≈ 90%) pour le développement et l’améliorations continue de la solution
-* Des dépenses de **fonctionnement** (≈ 10%) pour la maintenance, l’hébergement, les emails et les sms.
+* Des dépenses d’**investissement** (≈ 90%) pour le développement et l’amélioration continue de la solution
+* Des dépenses de **fonctionnement** (≈ 10%) pour la maintenance, l’hébergement, les e-mails et les SMS.
 
 ## **Petite administration**
 
@@ -41,9 +41,9 @@ Pour simuler les coûts de fonctionnement de votre administration, vous pouvez m
 
 ## **Le partenariat pour des besoins spécifiques**
 
-Vous êtes un grand compte  - un Ministère ou une Agence nationale gestionnaire d'une politique publique - envisageant un projet à grande échelle ? Vous avez des besoins techniques spécifiques (intégration à un SI, à un portail d'information citoyen, au développement d'une API) ?
+Vous êtes un grand compte — un ministère ou une agence nationale gestionnaire d’une politique publique — envisageant un projet à grande échelle ? Vous avez des besoins techniques spécifiques (intégration à un SI, à un portail d’information citoyen, au développement d’une API) ?
 
-Plutôt que de développer une solution maison, vous pouvez déployer RDV Service Public dans votre réseau d'administration. Le partenariat engagera notre équipe dans l'étude de vos besoins produits et techniques afin de les inscrire dans la feuille de route de RDV Service Public. Ce partenariat engage la signature d'une convention pour définir les objectifs et la participation financière de votre administration dans le commun numérique.
+Plutôt que de développer une solution maison, vous pouvez déployer RDV Service Public dans votre réseau d’administration. Le partenariat engagera notre équipe dans l’étude de vos besoins produits et techniques afin de les inscrire dans la feuille de route de RDV Service Public. Ce partenariat engage la signature d’une convention pour définir les objectifs et la participation financière de votre administration dans le commun numérique.
 
 * Des frais d’**investissement** ✅
 * Des frais de **fonctionnement** ✅

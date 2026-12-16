@@ -10,11 +10,11 @@ Changer d’outil, ce n’est pas seulement une configuration technique, c’est
 
 {% stepper %}
 {% step %}
-#### Partager l'ambition à l'équipe 🎯
+#### Partager l’ambition à l’équipe 🎯
 
 _Pourquoi changer ?_&#x20;
 
-Les raison d'un changement peuvent variés selon vos cas d'usage. Il est essentiel de partir d'un constat commun, partagé par toute l'équipe, pour faciliter l'adoption au changement.&#x20;
+Les raisons d’un changement peuvent varier selon vos cas d’usage. Il est essentiel de partir d’un constat commun, partagé par toute l’équipe, pour faciliter l’adoption au changement.&#x20;
 
 * Simplifier la gestion des rendez-vous ?&#x20;
 * Réduire les appels entrants ?&#x20;
@@ -26,11 +26,11 @@ Les raison d'un changement peuvent variés selon vos cas d'usage. Il est essenti
 
 _Qui est responsable de quoi dans ce changement ?_&#x20;
 
-L'impulsion du changement peut venir d'une direction ou des agents métiers confrontés directement aux problématiques. Chacun participera à son niveau au changement !&#x20;
+L’impulsion du changement peut venir d’une direction ou des agents métiers confrontés directement aux problématiques. Chacun participera à son niveau au changement !&#x20;
 
-Les agents métiers : ils auront un rôle essentiel car ils sont au coeur des problématiques métiers et dans le quotidien de l'utilisation. Ils seront alors les meilleurs alliés pour définir les besoins métiers précis et ainsi configurer la solution dans la bonne direction !&#x20;
+Les agents métiers : ils auront un rôle essentiel car ils sont au coeur des problématiques métiers et dans le quotidien de l’utilisation. Ils seront alors les meilleurs alliés pour définir les besoins métiers précis et ainsi configurer la solution dans la bonne direction !&#x20;
 
-Un référent outil : Il devra présenter et proposer un premier niveau de support aux agents métiers. Il est parfois plus simple de poser une question à un ou une collègue du couloir que d'écrire un mot au support de l'équipe produit ! Pour faciliter le déploiement, il est alors recommander d'identifier une personne référente au sein de votre équipe. Cette personne pourra assister à des sessions de formation et présentation collective régulièrement organisées par nos équipes !&#x20;
+Un référent outil : Il devra présenter et proposer un premier niveau de support aux agents métiers. Il est parfois plus simple de poser une question à un ou une collègue du couloir que d’écrire un mot au support de l’équipe produit ! Pour faciliter le déploiement, il est alors recommandé d’identifier une personne référente au sein de votre équipe. Cette personne pourra assister à des sessions de formation et présentation collective régulièrement organisées par nos équipes !&#x20;
 {% endstep %}
 
 {% step %}
@@ -85,6 +85,6 @@ Ces retours sont précieux : ils permettent d’ajuster progressivement la confi
 
 #### Nous pouvons vous aider !&#x20;
 
-Nous pouvons, lors d'un temps d'échange individuel, vous accompagner dans la mise en place de la solution ! L'occasion de nous présenter vos besoins et de vous aider à la configuration et au déploiement de RDV Service Public dans le quotidien de votre équipe.  &#x20;
+Nous pouvons, lors d’un temps d’échange individuel, vous accompagner dans la mise en place de la solution ! L’occasion de nous présenter vos besoins et de vous aider à la configuration et au déploiement de RDV Service Public dans le quotidien de votre équipe.  &#x20;
 
-<table data-view="cards"><thead><tr><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td align="center"><h4><mark style="color:blue;">Rencontrer l'équipe <strong>↗</strong></mark></h4></td><td><a href="https://cal.com/team/rdv-service-public/accompagnement">https://cal.com/team/rdv-service-public/accompagnement</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td align="center"><h4><mark style="color:blue;">Rencontrer l’équipe <strong>↗</strong></mark></h4></td><td><a href="https://cal.com/team/rdv-service-public/accompagnement">https://cal.com/team/rdv-service-public/accompagnement</a></td></tr></tbody></table>

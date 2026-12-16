@@ -4,13 +4,13 @@ icon: map-location
 
 # Configurer son espace
 
-En tant qu’_Agent Admin d’Espace_, votre rôle est de configurer l’espace RDV Service Public de manière à ce que vos agents disposent d’une solution adaptée à leurs réalités métier. Votre rôle d’administrateur vise à offrir aux agents un cadre simple, cohérent et efficace pour simplifier le déploiement et l'utilisation.
+En tant qu’_Agent Admin d’Espace_, votre rôle est de configurer l’espace RDV Service Public de manière à ce que vos agents disposent d’une solution adaptée à leurs réalités métier. Votre rôle d’administrateur vise à offrir aux agents un cadre simple, cohérent et efficace pour simplifier le déploiement et l’utilisation.
 
 ***
 
 * Périmètre d’accès : tous les agendas, organisations et services de l’espace
 * Périmètre de configuration : espace et toutes les organisations
-* Tâches : créer l’espace, structurer les organisations et les services, nommer les _Agents Admin_ dans les organisations et nommer d'autres _Agent Admin d'Espace_
+* Tâches : créer l’espace, structurer les organisations et les services, nommer les _Agents Admin_ dans les organisations et nommer d’autres _Agents Admin d’Espace_
 
 ***
 
@@ -31,7 +31,7 @@ Pour inviter un agent :
 3. Associez-le à la ou aux organisations concernées.
 
 {% hint style="danger" %}
-**Vous devez inviter les agents individuellement. Il n'est pas possible d'envoyer des invitations à plusieurs adresses e-mail simultanément.**
+**Vous devez inviter les agents individuellement. Il n’est pas possible d’envoyer des invitations à plusieurs adresses e-mail simultanément.**
 
 **L’invitation doit être validée par l’agent dans un délai d’une semaine. Passé ce délai, vous devrez procéder à une nouvelle invitation.**
 {% endhint %}
@@ -39,7 +39,7 @@ Pour inviter un agent :
 Une fois l’invitation envoyée, l’agent recevra un e-mail contenant un lien lui permettant de rejoindre votre espace.\
 L’agent devra obligatoirement valider cette invitation avant que vous puissiez gérer ses paramètres.
 
-#### Gérer les droits d'accès des agents
+#### Gérer les droits d’accès des agents
 
 Après validation de l’invitation par l’agent, vous pourrez :
 
@@ -67,7 +67,7 @@ Votre équipe informatique peut développer un module dans votre SI pour :
 
 Cette intégration vous permet de :
 
-* Automatiser certaines tâches (mise à jour de calendriers, notifications internes, etc).
+* Automatiser certaines tâches (mise à jour de calendriers, notifications internes, etc.)
 * Réduire les saisies manuelles.
 * Offrir une meilleure synchronisation entre **RDV Service Public** et vos outils internes.
 
@@ -109,7 +109,7 @@ Cliquez ensuite sur la tuile « Fiches rendez-vous ».
 
 <figure><img src="../.gitbook/assets/Sans titre 2.png" alt=""><figcaption></figcaption></figure>
 
-Vous pourrez ensuite activer ou désactiver votre les différentes options décrites ci-après.
+Vous pourrez ensuite activer ou désactiver les différentes options décrites ci-après.
 
 {% hint style="info" %}
 Si vous ne voyez pas « Paramètres de \[nom de votre espace] », c’est que vous n’êtes pas administrateur de celui-ci. Nous vous invitons donc à contacter votre administrateur d’espace.
@@ -160,21 +160,21 @@ Un motif est avant tout un objet de rendez-vous qui se configure par un nom, une
 
 Les agents pourront créer des plages de disponibilités avec des motifs configurés et ainsi faciliter la recherche de créneaux dans votre organisation et planifier des rendez-vous.
 
-Si vous souhaitez proposer plusieurs modalités de rendez-vous (sur place, par téléphone, par visioconférence ou à domicile) ou plusieurs durée par défaut (30 minutes ou 60 minutes) pour un même motif, il sera nécessaire de dupliquer et créer plusieurs motifs.
+Si vous souhaitez proposer plusieurs modalités de rendez-vous (sur place, par téléphone, par visioconférence ou à domicile) ou plusieurs durées par défaut (30 minutes ou 60 minutes) pour un même motif, il sera nécessaire de dupliquer et créer plusieurs motifs.
 
 ***
 
 #### **Réservation en ligne**
 
-Un motif peut-être ouvert ou non à la prise de rendez-vous en ligne. Vous pouvez gérer cette option depuis le menu _**Réservation en ligne**_ (menu de gauche) ou depuis la page de détails du motif, avec le bouton _**Ouvrir à la réservation en ligne**_.
+Un motif peut être ouvert ou non à la prise de rendez-vous en ligne. Vous pouvez gérer cette option depuis le menu _**Réservation en ligne**_ (menu de gauche) ou depuis la page de détails du motif, avec le bouton _**Ouvrir à la réservation en ligne**_.
 
 {% hint style="success" %}
-**Une pastille&#x20;**_**en ligne**_**&#x20;s'affichera pour chaque motif.**
+**Une pastille&#x20;**_**en ligne**_**&#x20;s’affichera pour chaque motif.**
 {% endhint %}
 
-Dès lors que vous ouvrez la prise de rendez-vous en ligne pour un motif, vous accéderez à des options de configurations supplémentaires liées au **délais minimum et maximum de réservation** (section _**Options de réservation**_). En configurant ces options, vous pouvez limiter la visibilités des disponibilités des plages de disponibilités des agents dans le parcours de prise de rendez-vous en ligne.
+Dès lors que vous ouvrez la prise de rendez-vous en ligne pour un motif, vous accéderez à des options de configurations supplémentaires liées au **délais minimum et maximum de réservation** (section _**Options de réservation**_). En configurant ces options, vous pouvez limiter la visibilité des disponibilités des plages de disponibilités des agents dans le parcours de prise de rendez-vous en ligne.
 
-Aussi, vous pouvez offrir la possibilité à vos usagers de **modifier leur créneau de rendez-vous en autonomie**. Un bouton déplacer le RDV s'affichera depuis leur récapitulatif de rendez-vous accessible depuis les notifications email et SMS.
+Aussi, vous pouvez offrir la possibilité à vos usagers de **modifier leur créneau de rendez-vous en autonomie**. Un bouton « Déplacer le RDV » s’affichera depuis leur récapitulatif de rendez-vous accessible depuis les notifications e-mail et SMS.
 
 ***
 
@@ -184,8 +184,8 @@ Vous pouvez personnaliser des instructions de rendez-vous, motif par motif. Vous
 
 Cette fonctionnalité permet de faire afficher ces instructions :
 
-* **Avant le rendez-vous** (champ _Instructions à accepter avant la prise du rendez-vous_) : dans le parcours en ligne, avant qu'un usager sélectionne un créneau
-* **Après le rendez-vous** (champ _Indications affichées après la confirmation du rendez-vous_) : dans l'écran de confirmation du rendez-vous ainsi que dans la notification SMS, via l'URL _info/annulation_ et dans la notification email, via le champ _information supplémentaires_
+* **Avant le rendez-vous** (champ _Instructions à accepter avant la prise du rendez-vous_) : dans le parcours en ligne, avant qu’un usager sélectionne un créneau
+* **Après le rendez-vous** (champ _Indications affichées après la confirmation du rendez-vous_) : dans l’écran de confirmation du rendez-vous ainsi que dans la notification SMS, via l’URL _info/annulation_ et dans la notification e-mail, via le champ _informations supplémentaires_
 
 </details>
 
@@ -221,12 +221,12 @@ Vous avez également la possibilité d’ajouter une nouvelle organisation à vo
 
 Par défaut, les dimanches sont cachés du calendrier et les jours fériés sont automatiquement considérés comme des jours où tous les agents sont indisponibles.
 
-Cependant, si votre service travaille le dimanche et/ou les jours fériés, vous pouvez activer l'option de ce menu pour que les dimanches et les jours fériés soient considérés comme des jours normaux.
+Cependant, si votre service travaille le dimanche et/ou les jours fériés, vous pouvez activer l’option de ce menu pour que les dimanches et les jours fériés soient considérés comme des jours normaux.
 
 Vos agents pourront alors ouvrir des créneaux sur ces jours.
 
 </details>
 
 {% hint style="success" %}
-Vous trouverez également des informations complémentaires dans la [**Foire Aux Questions**​](faq.md)
+Vous trouverez également des informations complémentaires dans la [**Foire aux questions**](faq.md)
 {% endhint %}

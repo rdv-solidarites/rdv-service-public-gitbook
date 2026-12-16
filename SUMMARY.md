@@ -34,7 +34,7 @@ collapsed: true
 ## Intégration
 
 * [Formulaire](integration/formulaire.md)
-* [Titres Sécurisés](integration/titres-securises.md)
+* [Titres sécurisés](integration/titres-securises.md)
 
 ## Documentation technique
 
