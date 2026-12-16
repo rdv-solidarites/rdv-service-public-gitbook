@@ -4,7 +4,7 @@ icon: user-tie
 
 # Agents
 
-## Puis-je associer un agent à plusieurs organisations ?
+## Association d’un agent à plusieurs organisations
 
 Un agent peut être associé à plusieurs organisations. Cette association lui donnera accès aux agendas des agents rattachés à son service dans chacune de ces organisations. Seul un agent administrateur d'espace peut associer un agent à plusieurs organisations.
 
@@ -14,7 +14,7 @@ Pour ajouter un agent à plusieurs organisations :
 * Sélectionner _**Agents**_
 * Choisissez l'agent à modifier. Vous trouverez en bas de page les options d'affectations à de nouvelles organisations.
 
-## Quels sont les différents droits d’accès des agents ?
+## Droits d’accès des agents
 
 ### **Agent Basique**
 
@@ -54,7 +54,7 @@ Un **Agent d’accueil** (anciennement agent affecté au service secrétariat) b
 
 **Un Agent Admin doit ouvrir les motifs de prise de rendez-vous pour les agents d’accueil s'ils doivent réaliser des rendez-vous.**
 
-## Comment inviter des agents dans mon organisations ?
+## Invitation d’un agent dans une organisation
 
 Pour inviter un agent :
 
@@ -67,7 +67,7 @@ Pour inviter un agent :
 
 **Si vous invitez un agent dans plusieurs organisations, chaque invitation sera validée automatiquement après la première, sans nouvel email d'invitation.**
 
-## Comment modifier le services d’un agent ?
+## Modification du service d’un agent
 
 Pour modifier le service d'un agent :
 
@@ -75,9 +75,9 @@ Pour modifier le service d'un agent :
 * Cliquer sur _**Agents**_ et sélectionner _**modifier**_
 * Associer l'agent à un ou plusieurs services pour définir ses droits d'accès
 
-**Seul un agent admin d'espace pour modifier les services d'un agent.**
+**Seul un agent admin d’espace peut modifier les services d’un agent.**
 
-## Comment supprimer un agent ?
+## Suppression d’un agent
 
 Pour supprimer un agent :
 

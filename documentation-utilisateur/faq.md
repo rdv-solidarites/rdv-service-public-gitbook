@@ -222,7 +222,7 @@ Vous trouverez la procédure pour gérer un doublon de fiche usager ici : [#fusi
 
 <summary><strong>Puis-je associer un agent à plusieurs organisations ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#puis-je-associer-un-agent-a-plusieurs-organisations](../fonctionnalites/agents.md#puis-je-associer-un-agent-a-plusieurs-organisations "mention")
+Vous trouverez la réponse à cette question ici : [#association-dun-agent-a-plusieurs-organisations](../fonctionnalites/agents.md#association-dun-agent-a-plusieurs-organisations "mention")
 
 </details>
 
@@ -230,7 +230,7 @@ Vous trouverez la réponse à cette question ici : [#puis-je-associer-un-agent-a
 
 <summary><strong>Quels sont les différents droits d’accès des agents ?</strong></summary>
 
-Vous trouverez le détail des droits d’accès des agents ici : [#quels-sont-les-differents-droits-dacces-des-agents](../fonctionnalites/agents.md#quels-sont-les-differents-droits-dacces-des-agents "mention")
+Vous trouverez le détail des droits d’accès des agents ici : [#droits-dacces-des-agents](../fonctionnalites/agents.md#droits-dacces-des-agents "mention")
 
 </details>
 
@@ -238,7 +238,7 @@ Vous trouverez le détail des droits d’accès des agents ici : [#quels-sont-le
 
 <summary><strong>Comment inviter des agents dans mon organisations ?</strong></summary>
 
-Vous trouverez la procédure pour inviter un agent ici : [#comment-inviter-des-agents-dans-mon-organisations](../fonctionnalites/agents.md#comment-inviter-des-agents-dans-mon-organisations "mention")
+Vous trouverez la procédure pour inviter un agent ici : [#invitation-dun-agent-dans-une-organisation](../fonctionnalites/agents.md#invitation-dun-agent-dans-une-organisation "mention")
 
 </details>
 
@@ -246,7 +246,7 @@ Vous trouverez la procédure pour inviter un agent ici : [#comment-inviter-des-a
 
 <summary><strong>Comment modifier le services d’un agent ?</strong></summary>
 
-Vous trouverez la procédure pour modifier le service d’un agent ici : [#comment-modifier-le-services-dun-agent](../fonctionnalites/agents.md#comment-modifier-le-services-dun-agent "mention")
+Vous trouverez la procédure pour modifier le service d’un agent ici : [#modification-du-service-dun-agent](../fonctionnalites/agents.md#modification-du-service-dun-agent "mention")
 
 </details>
 
@@ -254,7 +254,7 @@ Vous trouverez la procédure pour modifier le service d’un agent ici : [#comme
 
 <summary><strong>Comment supprimer un agent ?</strong></summary>
 
-Vous trouverez la procédure pour supprimer un agent ici : [#comment-supprimer-un-agent](../fonctionnalites/agents.md#comment-supprimer-un-agent "mention")
+Vous trouverez la procédure pour supprimer un agent ici : [#suppression-dun-agent](../fonctionnalites/agents.md#suppression-dun-agent "mention")
 
 </details>
 
