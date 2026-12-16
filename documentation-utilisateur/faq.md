@@ -308,7 +308,7 @@ Vous trouverez la procédure pour utiliser les services ici : [#activation-et-ut
 
 <summary><strong>À quoi servent les organisations ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#role-des-organisations](../fonctionnalites/organisations.md#role-des-organisations "mention")
+Les organisations permettent de gérer plusieurs sites de rendez-vous au sein de la même entité administrative. Plus de détails ici : [#role-des-organisations](../fonctionnalites/organisations.md#role-des-organisations "mention")
 
 </details>
 
@@ -324,7 +324,7 @@ Vous trouverez la réponse à cette question ici : [#options-de-configuration-du
 
 <summary><strong>Comment créer des organisations ?</strong></summary>
 
-Vous trouverez la procédure pour créer une organisation ici : [#creation-dune-organisation](../fonctionnalites/organisations.md#creation-dune-organisation "mention")
+Seul un agent admin d’espace peut créer une organisation. Plus de détails ici : [#creation-dune-organisation](../fonctionnalites/organisations.md#creation-dune-organisation "mention")
 
 </details>
 
