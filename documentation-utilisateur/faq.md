@@ -196,7 +196,7 @@ Vous trouverez la procédure pour trouver une disponibilité dans d’autres org
 
 <summary><strong>Puis-je modifier ou supprimer les données des usagers ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#modification-ou-suppression-des-donnees-des-usagers](../fonctionnalites/fiches-usagers.md#modification-ou-suppression-des-donnees-des-usagers "mention")
+Oui, via les options Modifier et Supprimer de la fiche usager. Plus de détails ici : [#modification-ou-suppression-des-donnees-des-usagers](../fonctionnalites/fiches-usagers.md#modification-ou-suppression-des-donnees-des-usagers "mention")
 
 </details>
 
