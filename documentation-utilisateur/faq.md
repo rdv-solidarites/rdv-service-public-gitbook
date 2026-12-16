@@ -264,7 +264,7 @@ Vous trouverez la procédure pour supprimer un agent ici : [#suppression-dun-age
 
 <summary><strong>À</strong> <strong>quoi servent les motifs ?</strong></summary>
 
-Le motif est la raison du rendez-vous. Il permet de catégoriser les prises de rendez-vous, d’informer l’agent sur le contenu attendu et d’affiner les options (présentiel, téléphone, visio, option de prise de rendez-vous en ligne). Il permet également une configuration fine des disponibilités des agents selon leurs compétences ou capacités dans leurs plages d'ouverture.
+Le motif est la raison du rendez-vous. Plus de détails ici : [#role-des-motifs](../fonctionnalites/motifs.md#role-des-motifs "mention")
 
 </details>
 
@@ -272,14 +272,7 @@ Le motif est la raison du rendez-vous. Il permet de catégoriser les prises de r
 
 <summary><strong>Puis-je dupliquer des motifs dans une nouvelle organisation ?</strong></summary>
 
-Vous pouvez dupliquer des motifs déjà créé dans une autre organisation. Cette fonctionnalité permet de répliquer une configuration dans une autre organisation en s'évitant de créer de nouveau tous les motifs.
-
-Pour dupliquer un motif :
-
-* Accéder à vos motifs depuis _**Configuration**_ puis _**Motifs de rendez-vous**_
-* Cliquer sur l'émoticône _**dupliquer**_ à droite de chaque motif
-* Sélectionner l'organisation dans laquelle dupliquer le motif
-* Au besoin, modifier des configurations du motif
+Oui, vous pouvez dupliquer des motifs dans une autre organisation. Plus de détails ici : [#duplication-de-motifs-dans-une-autre-organisation](../fonctionnalites/motifs.md#duplication-de-motifs-dans-une-autre-organisation "mention")
 
 </details>
 
@@ -287,16 +280,7 @@ Pour dupliquer un motif :
 
 <summary><strong>Puis-je modifier des motifs en masse ?</strong></summary>
 
-Vous pouvez modifier des par lot. Cette fonctionnalité permet de changer des configurations pour plusieurs motifs en même temps et ainsi gagner du temps.
-
-Pour modifier des motifs en masse :
-
-* Cliquer sur votre nom en haut à droite, puis sur _**Paramètres de \[nom de votre espace]**_
-* Sélectionner _**Motifs**_
-* Filtrer et rechercher les motifs à modifier et sélectionner les par lot.
-* Cliquer sur _**modifier les motifs**_
-
-**Seul un agent admin d'espace peut modifier des motif en masse.**
+Oui, mais seul un agent admin d’espace peut modifier des motifs en masse. Plus de détails ici : [#modification-de-motifs-en-masse](../fonctionnalites/motifs.md#modification-de-motifs-en-masse "mention")
 
 </details>
 
@@ -306,23 +290,7 @@ Pour modifier des motifs en masse :
 
 <summary><strong>À quoi servent les services ?</strong></summary>
 
-Les **services** servent à organiser votre espace et vos organisations en sous-ensembles distincts, chacun avec ses propres **agents** et **motifs**. Concrètement, ils permettent :
-
-* **le cloisonnement** : séparer les activités pour que chaque service ait ses propres règles, agents et motifs.
-* **la visibilité** : donner à chaque agent une vue adaptée à son service, sans être noyé dans l’ensemble des motifs et informations de toute l'organisation.
-
-***
-
-Sans **services** activés :
-
-* Tous les agents voient l’ensemble des motifs de rendez-vous.
-* Par exemple, un agent de l’état civil pourrait avoir accès à des demandes liées à l’urbanisme ou à la petite enfance, ce qui peut générer de la confusion.
-
-Avec **services** activés :
-
-* Vous pouvez créer un **service État civil**, un **service Urbanisme**, un **service Petite enfance.**
-* Chaque service dispose de ses propres **motifs** (par exemple : “Demande de carte d’identité” pour l’État civil, “Permis de construire” pour l’Urbanisme).
-* Vous associez ensuite vos **agents** aux services concernés : les agents de l’État civil ne verront que les motifs qui leur sont liés, et ainsi de suite.
+Les services servent à organiser votre espace en sous-ensembles cloisonnés, chacun avec ses agents et ses motifs. Plus de détails ici : [#role-des-services](../fonctionnalites/services.md#role-des-services "mention")
 
 </details>
 
@@ -330,24 +298,7 @@ Avec **services** activés :
 
 <summary><strong>Comment utiliser les services ?</strong></summary>
 
-Par défaut, lors de la création de votre compte, aucun service ne sera actif dans votre espace.
-
-{% hint style="info" %}
-**Seul un agent admin d'espace peut activer les services.**
-{% endhint %}
-
-Pour activer les services :
-
-* Cliquer sur votre nom en haut à droite, puis sur _**Paramètres de \[nom de votre espace]**_
-* Sélectionner _**Services**_
-* Sélectionner les services que vous souhaitez activer parmi la liste
-* Cliquer sur _**enregistrer**_ en bas de page
-
-{% hint style="warning" %}
-Si vous avez déjà créé des motifs et des agents et que vous choisissez désormais un fonctionnement basé sur les services, il faudra associer vos motifs au service nouvellement activé, ainsi que rattacher vos agents aux services correspondants.
-{% endhint %}
-
-En effet, pour profiter des fonctionnalités de cloisonnement et de visibilité, vous devez activer les services, puis répartir vos motifs et vos agents dans les services que vous venez de créer.
+Vous trouverez la procédure pour utiliser les services ici : [#activation-et-utilisation-des-services](../fonctionnalites/services.md#activation-et-utilisation-des-services "mention")
 
 </details>
 
@@ -357,9 +308,7 @@ En effet, pour profiter des fonctionnalités de cloisonnement et de visibilité,
 
 <summary><strong>À quoi servent les organisations ?</strong></summary>
 
-Les organisations permettent de gérer différents sites de rendez-vous au sein de la même entité administrative. Par exemple, une commune peut avoir plusieurs organisations : mairie, CCAS, médiathèque, etc. Cette fonctionnalité est utile si vous souhaitez créer des cloisonnements entre les agents de votre structure.
-
-En effet, créer plusieurs organisations permet de **cloisonner** vos agents selon le lieu d'exercice de leurs missions. Un agent d'une organisation (A) n’aura pas accès aux agendas ni aux options d’une autre organisation (B). Bien que vous pouvez, au besoin, associer un agent à plusieurs organisations.
+Les organisations permettent de gérer plusieurs sites de rendez-vous au sein de la même entité administrative. Plus de détails ici : [#role-des-organisations](../fonctionnalites/organisations.md#role-des-organisations "mention")
 
 </details>
 
@@ -367,15 +316,7 @@ En effet, créer plusieurs organisations permet de **cloisonner** vos agents sel
 
 <summary><strong>À quoi servent les options de configuration d'une organisation ?</strong></summary>
 
-Depuis le menu **Configuration**, les agents administrateurs peuvent accéder à la section **Informations de l’organisation** et y compléter plusieurs champs.
-
-Une fois renseignées, ces informations seront **mises à disposition des usagers**, notamment en cas de :
-
-* difficulté à annuler leur rendez-vous en autonomie,
-* besoin d’informations complémentaires,
-* demande de modification, etc.
-
-Ces éléments seront ensuite visibles dans les **récapitulatifs de rendez-vous**, accessibles depuis les **notifications email ou SMS**, afin de faciliter la prise de contact si nécessaire.
+Vous trouverez la réponse à cette question ici : [#options-de-configuration-dune-organisation](../fonctionnalites/organisations.md#options-de-configuration-dune-organisation "mention")
 
 </details>
 
@@ -383,14 +324,7 @@ Ces éléments seront ensuite visibles dans les **récapitulatifs de rendez-vous
 
 <summary><strong>Comment créer des organisations ?</strong></summary>
 
-Pour créer une nouvelle organisation :
-
-* Cliquer sur votre nom en haut à droite, puis sur _**Paramètres de \[nom de votre espace]**_
-* Cliquez sur _**Organisations**_ puis sur _**Créer une organisation**_.
-* L'agent admin d'espace qui crée l'organisation devient automatiquement le premier agent associé.
-* Cet agent admin pourra ensuite inviter d'autres agents dans cette organisation si nécessaire.
-
-**Seul un agent admin d'espace peut créer des organisations.**
+Seul un agent admin d’espace peut créer une organisation. Plus de détails ici : [#creation-dune-organisation](../fonctionnalites/organisations.md#creation-dune-organisation "mention")
 
 </details>
 
@@ -400,46 +334,7 @@ Pour créer une nouvelle organisation :
 
 <summary><strong>Comment utiliser la prescription externe ?</strong></summary>
 
-La fonctionnalité prescripteur permet à un partenaire extérieur à votre organisation (une association, une administration, une collectivité) de planifier un rendez-vous pour un usager dans vos disponibilités. Cette fonctionnalité a été développée pour permettre à des entités administratives différentes de rediriger des usagers d'un rendez-vous à l'autre. L'objectif est de **faciliter** et **accélérer** le parcours des usagers.
-
-Concrètement, un agent d'une structure X peut planifier un rendez-vous directement dans vos disponibilités. Vous pouvez alors informer vos structures partenaires qu'elles ont la possibilité de planifier des rendez-vous sur vos créneaux disponibles.
-
-{% hint style="info" %}
-**Par exemple, vous pouvez en informer la mairie de votre commune. Les secrétaires et agents d'accueil en contact avec des usagers pourront ainsi les rediriger vers un rendez-vous dans vos disponibilités.**
-{% endhint %}
-
-#### Comment l’utiliser ?
-
-***
-
-La première étape consiste à configurer des motifs de rendez-vous ouverts à la réservation en ligne dans vos plages de disponibilités. Pour plus d'informations, consultez Activer la prise de rendez-vous en ligne.
-
-Ensuite, il vous suffit de partager l'URL de prise de _**rendez-vous en ligne**_ avec les administrations de votre choix. Celles-ci pourront alors suivre le parcours prescripteur pour planifier des rendez-vous dans vos disponibilités.
-
-Si l'agent a besoin de plus d'informations sur le contexte du rendez-vous, il peut contacter le prescripteur en utilisant les coordonnées laissées par ce dernier. Ces informations sont accessibles depuis la fiche du rendez-vous.
-
-Les trois acteurs sont informés du rendez-vous par notifications :
-
-* Le prescripteur reçoit un e-mail confirmant le rendez-vous pour l'usager.
-* L'usager reçoit une confirmation de rendez-vous ainsi qu'un rappel 48 heures avant la rencontre avec le professionnel.
-* Le professionnel voit le rendez-vous apparaître directement dans son agenda. Selon la configuration de synchronisation, il peut également recevoir un e-mail ou voir le rendez-vous s'importer automatiquement dans son agenda externe.
-
-#### Que doit faire un prescripteur ?
-
-***
-
-Un prescripteur aura accès aux disponibilités de l'organisation via le parcours de prise de rendez-vous en ligne _**(plus d'informations Activer la prise de rendez-vous en ligne).**_
-
-Pour prendre rendez-vous pour un usager, le prescripteur devra sélectionner :
-
-* un **motif** de rendez-vous
-* un **créneau** de rendez-vous
-
-Après avoir choisi le motif et le créneau, le prescripteur doit cliquer sur _**« Je suis un prescripteur qui oriente un bénéficiaire »**_. Il sera ensuite invité à saisir ses coordonnées, puis celles de l'usager. Une fois toutes ces informations renseignées, il pourra _**confirmer le rendez-vous**_. Un récapitulatif du rendez-vous sera généré à la fin du processus.
-
-{% hint style="info" %}
-**Une fois le rendez-vous planifié, le prescripteur peut l'annuler (depuis la page de confirmation ou via le lien reçu par email), mais il ne peut pas le modifier. L'agent et l'usager peuvent l'annuler ou le modifier.**
-{% endhint %}
+Vous trouverez la procédure pour utiliser la prescription externe ici : [#prescription-externe](../fonctionnalites/prescription.md#prescription-externe "mention")
 
 </details>
 
@@ -447,28 +342,6 @@ Après avoir choisi le motif et le créneau, le prescripteur doit cliquer sur _*
 
 <summary><strong>Comment utiliser la prescription interne ?</strong></summary>
 
-La prescription interne permet aux agents de partager leurs disponibilités et de planifier des rendez-vous dans toutes les organisations de votre espace.
-
-{% hint style="warning" %}
-**Par défaut, un agent peut planifier des rendez-vous uniquement dans les plannings des agents de son service**
-{% endhint %}
-
-Par exemple, si votre espace dispose de deux organisations — _**MDS de Beaulieu**_ et _**MDS de Boudon**_ — les agents pourront planifier des rendez-vous dans ces deux organisations.
-
-#### Comment l’utiliser ?
-
-***
-
-{% hint style="success" %}
-**Ce parcours est possible si vos motifs sont ouverts aux prescripteurs. Cette configuration est accessible depuis la modification de vos motifs.**
-{% endhint %}
-
-Vous pouvez accéder aux disponibilités des agents d'une autre organisation depuis le bouton _**Trouver un rendez-vous**_ :
-
-**→ Cliquez sur&#x20;**_**Élargir votre recherche**_
-
-**→ Sélectionnez les informations du rendez-vous (motif, lieu, créneaux et usagers)**
-
-**→ Validez le rendez-vous en cliquant sur « Confirmer le RDV »**
+Vous trouverez la procédure pour utiliser la prescription interne ici : [#prescription-interne](../fonctionnalites/prescription.md#prescription-interne "mention")
 
 </details>

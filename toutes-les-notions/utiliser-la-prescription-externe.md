@@ -6,4 +6,4 @@ icon: circle-check
 
 Consultez la doc ici :&#x20;
 
-[https://aide.rdv-service-public.fr/documentation-utilisateur/faq#comment-utiliser-la-prescription-externe](https://aide.rdv-service-public.fr/documentation-utilisateur/faq#comment-utiliser-la-prescription-externe)
+[#prescription-externe](../fonctionnalites/prescription.md#prescription-externe "mention")

@@ -26,6 +26,10 @@ collapsed: true
 * [Les agendas](fonctionnalites/agendas.md)
 * [Fiches usagers](fonctionnalites/fiches-usagers.md)
 * [Agents](fonctionnalites/agents.md)
+* [Les motifs](fonctionnalites/motifs.md)
+* [Les services](fonctionnalites/services.md)
+* [Les organisations](fonctionnalites/organisations.md)
+* [La prescription](fonctionnalites/prescription.md)
 
 ## Intégration
 
