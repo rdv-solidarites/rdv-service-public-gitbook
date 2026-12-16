@@ -20,6 +20,7 @@ collapsed: true
 ```
 
 * [Notifications agents](fonctionnalites/notifications-agents.md)
+* [Synchronisation agenda](fonctionnalites/synchronisation-agenda.md)
 
 ## Intégration
 
