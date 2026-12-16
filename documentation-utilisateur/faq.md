@@ -264,7 +264,7 @@ Vous trouverez la procédure pour supprimer un agent ici : [#suppression-dun-age
 
 <summary><strong>À</strong> <strong>quoi servent les motifs ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#role-des-motifs](../fonctionnalites/motifs.md#role-des-motifs "mention")
+Le motif est la raison du rendez-vous. Plus de détails ici : [#role-des-motifs](../fonctionnalites/motifs.md#role-des-motifs "mention")
 
 </details>
 
@@ -272,7 +272,7 @@ Vous trouverez la réponse à cette question ici : [#role-des-motifs](../fonctio
 
 <summary><strong>Puis-je dupliquer des motifs dans une nouvelle organisation ?</strong></summary>
 
-Vous trouverez la procédure pour dupliquer un motif dans une autre organisation ici : [#duplication-de-motifs-dans-une-autre-organisation](../fonctionnalites/motifs.md#duplication-de-motifs-dans-une-autre-organisation "mention")
+Oui, vous pouvez dupliquer des motifs dans une autre organisation. Plus de détails ici : [#duplication-de-motifs-dans-une-autre-organisation](../fonctionnalites/motifs.md#duplication-de-motifs-dans-une-autre-organisation "mention")
 
 </details>
 
@@ -280,7 +280,7 @@ Vous trouverez la procédure pour dupliquer un motif dans une autre organisation
 
 <summary><strong>Puis-je modifier des motifs en masse ?</strong></summary>
 
-Vous trouverez la procédure pour modifier des motifs en masse ici : [#modification-de-motifs-en-masse](../fonctionnalites/motifs.md#modification-de-motifs-en-masse "mention")
+Oui, mais seul un agent admin d’espace peut modifier des motifs en masse. Plus de détails ici : [#modification-de-motifs-en-masse](../fonctionnalites/motifs.md#modification-de-motifs-en-masse "mention")
 
 </details>
 
