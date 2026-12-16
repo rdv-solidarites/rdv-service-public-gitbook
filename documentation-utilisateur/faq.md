@@ -138,7 +138,7 @@ Vous trouverez les actions possibles depuis le SMS ici : [#actions-possibles-dep
 
 <summary><strong>Qui peut voir et modifier mon agenda ?</strong></summary>
 
-Vous trouverez la réponse à cette question ici : [#qui-peut-voir-et-modifier-mon-agenda](../fonctionnalites/agendas.md#qui-peut-voir-et-modifier-mon-agenda "mention")
+Vous trouverez la réponse à cette question ici : [#visibilite-et-droits-de-modification-de-lagenda](../fonctionnalites/agendas.md#visibilite-et-droits-de-modification-de-lagenda "mention")
 
 </details>
 
@@ -146,7 +146,7 @@ Vous trouverez la réponse à cette question ici : [#qui-peut-voir-et-modifier-m
 
 <summary><strong>Comment utiliser les plages d’ouvertures ?</strong></summary>
 
-Vous trouverez la procédure pour les plages d’ouverture ici : [#comment-utiliser-les-plages-douvertures](../fonctionnalites/agendas.md#comment-utiliser-les-plages-douvertures "mention")
+Vous trouverez la procédure pour les plages d’ouverture ici : [#utilisation-des-plages-douverture](../fonctionnalites/agendas.md#utilisation-des-plages-douverture "mention")
 
 </details>
 
@@ -154,7 +154,7 @@ Vous trouverez la procédure pour les plages d’ouverture ici : [#comment-utili
 
 <summary><strong>Comment gérer une indisponibilité ponctuelle ?</strong></summary>
 
-Vous trouverez la procédure pour gérer une indisponibilité ici : [#comment-gerer-une-indisponibilite-ponctuelle](../fonctionnalites/agendas.md#comment-gerer-une-indisponibilite-ponctuelle "mention")
+Vous trouverez la procédure pour gérer une indisponibilité ici : [#gestion-dune-indisponibilite-ponctuelle](../fonctionnalites/agendas.md#gestion-dune-indisponibilite-ponctuelle "mention")
 
 </details>
 
@@ -162,7 +162,7 @@ Vous trouverez la procédure pour gérer une indisponibilité ici : [#comment-ge
 
 <summary><strong>Comment trouver une disponibilité auprès des agents de mon organisation ?</strong></summary>
 
-Vous trouverez la méthode pour trouver une disponibilité dans votre organisation ici : [#comment-trouver-une-disponibilite-aupres-des-agents-de-mon-organisation](../fonctionnalites/agendas.md#comment-trouver-une-disponibilite-aupres-des-agents-de-mon-organisation "mention")
+Vous trouverez la méthode pour trouver une disponibilité dans votre organisation ici : [#recherche-dune-disponibilite-dans-son-organisation](../fonctionnalites/agendas.md#recherche-dune-disponibilite-dans-son-organisation "mention")
 
 </details>
 
@@ -170,7 +170,7 @@ Vous trouverez la méthode pour trouver une disponibilité dans votre organisati
 
 <summary><strong>Comment planifier un rendez-vous ?</strong></summary>
 
-Vous trouverez la procédure pour planifier un rendez-vous ici : [#comment-planifier-un-rendez-vous](../fonctionnalites/agendas.md#comment-planifier-un-rendez-vous "mention")
+Vous trouverez la procédure pour planifier un rendez-vous ici : [#planification-dun-rendez-vous](../fonctionnalites/agendas.md#planification-dun-rendez-vous "mention")
 
 </details>
 
@@ -178,7 +178,7 @@ Vous trouverez la procédure pour planifier un rendez-vous ici : [#comment-plani
 
 <summary><strong>Comment exporter une liste de rendez-vous ?</strong></summary>
 
-Vous trouverez la procédure pour exporter une liste de rendez-vous ici : [#comment-exporter-une-liste-de-rendez-vous](../fonctionnalites/agendas.md#comment-exporter-une-liste-de-rendez-vous "mention")
+Vous trouverez la procédure pour exporter une liste de rendez-vous ici : [#export-de-la-liste-des-rendez-vous](../fonctionnalites/agendas.md#export-de-la-liste-des-rendez-vous "mention")
 
 </details>
 
@@ -186,7 +186,7 @@ Vous trouverez la procédure pour exporter une liste de rendez-vous ici : [#comm
 
 <summary><strong>Comment trouver une disponiblités dans d’autres organisations ?</strong></summary>
 
-Vous trouverez la procédure pour trouver une disponibilité dans d’autres organisations ici : [#comment-trouver-une-disponiblites-dans-dautres-organisations](../fonctionnalites/agendas.md#comment-trouver-une-disponiblites-dans-dautres-organisations "mention")
+Vous trouverez la procédure pour trouver une disponibilité dans d’autres organisations ici : [#recherche-dune-disponibilite-dans-dautres-organisations](../fonctionnalites/agendas.md#recherche-dune-disponibilite-dans-dautres-organisations "mention")
 
 </details>
 

@@ -4,11 +4,11 @@ icon: calendar-days
 
 # Les agendas
 
-## Qui peut voir et modifier mon agenda ?
+## Visibilité et droits de modification de l’agenda
 
 Par défaut, seuls les agents de votre service et de votre organisation peuvent consulter et planifier des rendez-vous dans votre agenda. De plus, les agents d’accueils (anciennement agents affectés au service secrétariat) de votre organisation ont un accès étendu : ils peuvent voir, modifier et planifier des rendez-vous de tous les agendas.
 
-## Comment utiliser les plages d’ouvertures ?
+## Utilisation des plages d’ouverture
 
 Les plages d’ouverture permettent de définir les disponibilités d’un agent. Une fois configurées, elles simplifient la prise de rendez-vous : les agents peuvent directement rechercher un créneau via le bouton _**Trouver un RDV**_, évitant ainsi une consultation fastidieuse des agendas individuels.
 
@@ -25,7 +25,7 @@ Vous pouvez créer une plage exceptionnelle (pour un jour unique) ou récurrente
 
 Les plages d’ouverture de plus d’un an sont automatiquement supprimées.
 
-## Comment gérer une indisponibilité ponctuelle ?
+## Gestion d’une indisponibilité ponctuelle
 
 Les indisponibilités permettent de signaler vos absences ponctuelles ou régulières à vos collègues et aux usagers. Cette fonctionnalité évite de modifier les plages d'ouvertures en cas d'indisponiblité ponctuelle des agents. Si une indisponibilité couvre la période d'une plage d'ouverture, les disponibilités de cette période seront supprimées.
 
@@ -42,7 +42,7 @@ Les indisponibilités apparaissent en gris sur votre agenda et ceux de vos coll�
 
 Pour une indisponibilité récurrente, il n'est pas possible de supprimer une seule occurrence. Vous devrez supprimer l'indisponibilité récurrente entière et en créer une nouvelle excluant l'occurrence non désirée.
 
-## Comment trouver une disponibilité auprès des agents de mon organisation ?
+## Recherche d’une disponibilité dans son organisation
 
 Le bouton _**Trouver un rendez-vous**_ permet de rechercher rapidement des disponibilités dans votre organisation ou service, évitant ainsi une consultation manuelle des agendas.
 
@@ -60,7 +60,7 @@ Conditions d’accès :
 
 Si plusieurs agents sont disponibles sur le même créneau et motif, la première disponibilité enregistrée sera sélectionnée.
 
-## Comment planifier un rendez-vous ?
+## Planification d’un rendez-vous
 
 Après avoir sélectionné une disponibilité via _**Trouver un RDV**_, vous passerez à la planification du rendez-vous :
 
@@ -76,7 +76,7 @@ Un récapitulatif s’affiche avec la date, l’heure, l’agent et le lieu du r
 
 Un dernier récap vous permet d’activer ou désactiver les notifications pour ce rendez-vous.
 
-## Comment exporter une liste de rendez-vous ?
+## Export de la liste des rendez-vous
 
 Le **statut d’agent administrateur** permet d’extraire les statistiques de votre organisation au format **.xls**, en complément de leur visualisation dans l’onglet _**Statistiques**_.
 
@@ -90,7 +90,7 @@ Le **statut d’agent administrateur** permet d’extraire les statistiques de v
 
 **L’extraction se fait par organisation. Si vous en gérez plusieurs, vous devez effectuer une exportation pour chacune.**
 
-## Comment trouver une disponiblités dans d’autres organisations ?
+## Recherche d’une disponibilité dans d’autres organisations
 
 Vous pouvez permettre aux agents de planifier des rendez-vous dans d'autres organisations si vous disposez de plusieurs organisations. Ce parcours est possible par la fonctionnalité _**prescripteur**_**.**
 
