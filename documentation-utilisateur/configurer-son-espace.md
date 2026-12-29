@@ -200,7 +200,7 @@ Vous avez la possibilité d’**activer un service** pour qu’il soit disponibl
 Vous pouvez également **désactiver un service**. Les agents ne pourront alors plus être affectés à ce service.
 
 {% hint style="info" %}
-**Si le service souhaité n’apparaît pas dans la liste proposée, vous pouvez en faire la demande en nous contactant via ce** [**formulaire**](https://rdv.anct.gouv.fr/aide/demande_support/new?role=agent\&sujet=Ajout+d%E2%80%99un+service)**.**
+**Si le service souhaité n’apparaît pas dans la liste proposée, vous pouvez le créer vous-même :** [#creer-un-nouveau-service](../fonctionnalites/services.md#creer-un-nouveau-service "mention")
 {% endhint %}
 
 </details>

@@ -29,15 +29,27 @@ Avec **services** activés :
 Par défaut, lors de la création de votre compte, aucun service ne sera actif dans votre espace.
 
 {% hint style="info" %}
-**Seul un agent admin d'espace peut activer les services.**
+**Seul un agent admin d'espace peut activer ou créer des services.**
 {% endhint %}
 
 Pour activer les services :
 
 * Cliquer sur votre nom en haut à droite, puis sur _**Paramètres de \[nom de votre espace]**_
 * Sélectionner _**Services**_
-* Sélectionner les services que vous souhaitez activer parmi la liste
-* Cliquer sur _**enregistrer**_ en bas de page
+* Rechercher si besoin un service par son nom, puis cliquer sur _**Filtrer**_
+* Cliquer sur l'interrupteur de chaque service que vous souhaitez activer. La modification est enregistrée automatiquement
+
+### Créer un nouveau service
+
+Si le service souhaité n'apparaît pas dans la liste, vous pouvez le créer vous-même :
+
+* En bas de la liste des services, cliquer sur _**Créer un nouveau service**_ (ou sur _**Créer ce service**_ si votre recherche n'a donné aucun résultat)
+* Renseigner le _**Nom du service**_ (60 caractères maximum) et le _**Nom court du service**_ (40 caractères maximum), qui sera affiché dans les notifications SMS
+* Cliquer sur _**Créer le service**_
+
+Le service est automatiquement activé dans votre espace. Si le nom choisi existe déjà, activez le service correspondant depuis la liste ou choisissez un autre nom.
+
+### Associer vos motifs et vos agents
 
 {% hint style="warning" %}
 Si vous avez déjà créé des motifs et des agents et que vous choisissez désormais un fonctionnement basé sur les services, il faudra associer vos motifs au service nouvellement activé, ainsi que rattacher vos agents aux services correspondants.
