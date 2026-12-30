@@ -180,12 +180,13 @@ Aussi, vous pouvez offrir la possibilité à vos usagers de **modifier leur cré
 
 #### **Consignes à destination de l’usager**
 
-Vous pouvez personnaliser des instructions de rendez-vous, motif par motif. Vous pouvez personnaliser ces consignes depuis la section _**Consignes à destination de l’usager**_ de la page du motif, en cliquant sur _**Modifier la section**_.
+Vous pouvez personnaliser les consignes d’un motif depuis la section _**Consignes à destination de l’usager**_ de la page du motif, en cliquant sur _**Modifier la section**_.
 
-Cette fonctionnalité permet de faire afficher ces instructions :
+Trois messages peuvent être configurés :
 
-* **Avant le rendez-vous** (champ _Instructions à accepter avant la prise du rendez-vous_) : dans le parcours en ligne, avant qu'un usager sélectionne un créneau
-* **Après le rendez-vous** (champ _Indications affichées après la confirmation du rendez-vous_) : dans l'écran de confirmation du rendez-vous ainsi que dans la notification SMS, via l'URL _info/annulation_ et dans la notification email, via le champ _information supplémentaires_
+* **Avant le rendez-vous** (champ _**Instructions à accepter avant la prise du RDV**_) : dans le parcours de prise de rendez-vous en ligne, sous la forme d’une modale que l’usager doit accepter pour poursuivre.
+* **Après le rendez-vous** (champ _**Instructions affichées après la prise du RDV**_) : dans le récapitulatif du rendez-vous, notamment sur l’écran de confirmation et depuis le lien _**Infos/Annulation**_ du SMS, ainsi que dans les e-mails de création, de modification et de rappel.
+* **En cas d’annulation** (champ _**Message d’avertissement en cas d’annulation**_) : dans la modale affichée lorsque l’usager demande à annuler son rendez-vous ou sa participation.
 
 </details>
 

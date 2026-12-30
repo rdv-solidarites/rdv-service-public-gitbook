@@ -30,4 +30,6 @@ Pour modifier des motifs en masse :
 * Filtrer et rechercher les motifs à modifier et sélectionner les par lot.
 * Cliquer sur _**modifier les motifs**_
 
+Les trois consignes à destination de l’usager peuvent également être modifiées dans ce formulaire.
+
 **Seul un agent admin d'espace peut modifier des motif en masse.**
