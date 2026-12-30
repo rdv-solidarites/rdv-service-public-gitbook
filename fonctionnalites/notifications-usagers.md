@@ -21,19 +21,19 @@ Plusieurs actions déclenchent l'envoi de SMS :
 
 ## Ajout d'instructions dans les notifications aux usagers
 
-Il est possible d’ajouter des instructions dans les notifications emails que recevront les usagers. Ces instructions peuvent être personnalisées motif par motif.
+Il est possible d’ajouter des instructions dans les e-mails que recevront les usagers. Ces instructions peuvent être personnalisées motif par motif.
 
-Pour ajouter des instructions dans les notification email :
+Pour ajouter des instructions dans les e-mails :
 
 * Ouvrir le motif depuis _**Configuration**_ puis _**Motifs de rendez-vous**_
 * Dans la section _**Consignes à destination de l’usager**_, cliquer sur _**Modifier la section**_
-* Compléter le champ _**Indications affichées après la confirmation du rendez-vous**_
+* Compléter le champ _**Instructions affichées après la prise du RDV**_
 
-Ces informations apparaîtront à 3 niveaux :
+Ces informations apparaîtront à trois niveaux :
 
 * Dans le dernier écran de confirmation du parcours usager
-* Dans la notification email de création et de rappel usager
-* Dans la note d'information accessible depuis l'URL du SMS
+* Dans les e-mails de création, de modification et de rappel envoyés à l’usager
+* Dans le récapitulatif du rendez-vous accessible depuis le lien _**Infos/Annulation**_ du SMS
 
 ## Actions possibles depuis le SMS de l'usager
 

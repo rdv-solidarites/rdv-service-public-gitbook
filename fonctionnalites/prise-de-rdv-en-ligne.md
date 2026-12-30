@@ -24,15 +24,15 @@ Un lien URL est disponible dans le menu _**Réservation en ligne**_. Ce lien per
 
 ## Ajout d'un formulaire dans le parcours en ligne
 
-Il n'est pas possible d'intégrer de formulaire ou de questionnaire en amont du choix du créneaux. Cette fonctionnalité n'exsite pas encore dans notre solution. Toutefois, vous pouvez personnaliser un message d'instruction qui s'affichera dans le parcours de prise de rendez-vous en ligne. Ce message est personnalisable motif par motif.
+Il n'est pas possible d'intégrer de formulaire ou de questionnaire en amont du choix du créneau. Cette fonctionnalité n'existe pas encore dans notre solution. Toutefois, vous pouvez personnaliser des instructions à faire accepter dans le parcours de prise de rendez-vous en ligne. Ces instructions sont personnalisables motif par motif.
 
-Pour ajouter un message d'instruction :
+Pour ajouter des instructions :
 
 * Ouvrir le motif depuis _**Configuration**_ puis _**Motifs de rendez-vous**_
 * Dans la section _**Consignes à destination de l’usager**_, cliquer sur _**Modifier la section**_
-* Compléter le champ _**Instructions à accepter avant la prise du rendez-vous**_
+* Compléter le champ _**Instructions à accepter avant la prise du RDV**_
 
-Ces informations apparaîtront entre la sélection du lieu de rendez-vous et du créneau de rendez-vous dans le parcours en ligne.
+Ces instructions sont présentées sous la forme d’une modale que l’usager doit accepter pour poursuivre.
 
 ## Intégration de type iFrame sur un site internet
 
